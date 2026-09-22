@@ -1,0 +1,669 @@
+{
+	id: "052985242A446F1D"
+	group: ""
+	order_index: 70
+	filename: "deeper_and_darker"
+	title: "Deeper and Darker"
+	icon: {
+		id: "minecraft:sculk"
+	}
+	default_quest_shape: ""
+	quests: [
+		{
+			id: "025DB92258374A2F"
+			x: 8.0d
+			y: 8.0d
+			shape: "hexagon"
+			title: "Cover Me with Sculk"
+			description: [
+				"Protect yourself with a full set of Warden Armor"
+			]
+			icon: {
+				id: "deeperdarker:warden_chestplate"
+			}
+			dependencies: [
+				"223AEDE08494D302"
+			]
+			tasks: [
+				{
+					id: "1DA5F56C2EAE3ED8"
+					type: "advancement"
+					advancement: "deeperdarker:main/warden_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0A3A251A974F2C1F"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 2
+					}
+				}
+				{
+					id: "27ABDD703A624704"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "30BB2FDA1CC57F0C"
+			x: 4.0d
+			y: 5.5d
+			shape: "hexagon"
+			title: "Phantom Thief"
+			description: [
+				"Slay the Warden and take its heart"
+			]
+			icon: {
+				id: "deeperdarker:heart_of_the_deep"
+			}
+			dependencies: [
+				"0823052FD08C391D"
+			]
+			tasks: [
+				{
+					id: "073ED10D4255CCB7"
+					type: "advancement"
+					advancement: "deeperdarker:main/kill_warden"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3CB583843D55A7B0"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 2
+					}
+				}
+				{
+					id: "1E3339B890AF9B93"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "2D4D9D8B37E9E788"
+			x: 8.0d
+			y: 2.0d
+			shape: "rsquare"
+			title: "Abyssal Descent"
+			description: [
+				"Explore the depths for a temple"
+			]
+			icon: {
+				id: "deeperdarker:cut_sculk_stone"
+			}
+			dependencies: [
+				"15F1A1E5A6214A50"
+			]
+			tasks: [
+				{
+					id: "08F41BCB22A7B4C2"
+					type: "advancement"
+					advancement: "deeperdarker:main/find_ancient_temple"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3981E38A60157F2E"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "2CD6ABB5819A735B"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "24CCBFB8DB6EBEAA"
+			x: 8.0d
+			y: 0.0d
+			shape: "hexagon"
+			title: "Echolocation"
+			description: [
+				"Explore all Otherside biomes"
+			]
+			icon: {
+				id: "deeperdarker:warden_boots"
+			}
+			dependencies: [
+				"15F1A1E5A6214A50"
+			]
+			tasks: [
+				{
+					id: "2F1DF99866A79475"
+					type: "advancement"
+					advancement: "deeperdarker:main/explore_otherside"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "237381B379E6F112"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 2
+					}
+				}
+				{
+					id: "11A693FC37F7A493"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "23CF6F024D4620DD"
+			x: 8.0d
+			y: 6.0d
+			title: "Noise Complaint"
+			description: [
+				"Acquire a Sonorous Staff"
+			]
+			icon: {
+				id: "deeperdarker:sonorous_staff"
+			}
+			dependencies: [
+				"15F1A1E5A6214A50"
+			]
+			tasks: [
+				{
+					id: "149B69494480CB1A"
+					type: "advancement"
+					advancement: "deeperdarker:main/obtain_sonorous_staff"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2172CBF8F4CF400E"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3AEC1B787A9038A3"
+			x: 10.0d
+			y: 2.0d
+			title: "Remote Storage"
+			description: [
+				"Acquire a Sculk Transmitter"
+			]
+			icon: {
+				id: "deeperdarker:sculk_transmitter"
+			}
+			dependencies: [
+				"2D4D9D8B37E9E788"
+			]
+			tasks: [
+				{
+					id: "3BC0D5D914662AFC"
+					type: "advancement"
+					advancement: "deeperdarker:main/obtain_sculk_transmitter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "33E76953FE0E1BF2"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "039B9D799992D3D3"
+			x: 8.0d
+			y: 4.0d
+			shape: "hexagon"
+			title: "Sculk Slayer"
+			description: [
+				"Kill one of every Sculk monster"
+			]
+			icon: {
+				id: "deeperdarker:warden_sword"
+			}
+			dependencies: [
+				"15F1A1E5A6214A50"
+			]
+			tasks: [
+				{
+					id: "3761239674AAC884"
+					type: "advancement"
+					advancement: "deeperdarker:main/kill_all_sculk_mobs"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2A79D9BE2FD34945"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 2
+					}
+				}
+				{
+					id: "03587B037560D1D0"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "15F1A1E5A6214A50"
+			x: 6.0d
+			y: 3.0d
+			title: "Below the Bedrock"
+			description: [
+				"Deep below the bedrock, the darkness awaits"
+			]
+			icon: {
+				id: "minecraft:reinforced_deepslate"
+			}
+			dependencies: [
+				"30BB2FDA1CC57F0C"
+			]
+			tasks: [
+				{
+					id: "28D00985FAE7A67D"
+					type: "advancement"
+					advancement: "deeperdarker:main/enter_otherside"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3B33AF79F5BDCB91"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "223AEDE08494D302"
+			x: 6.0d
+			y: 8.0d
+			title: "Sculk Engineer"
+			description: [
+				"Reinforce an Echo Shard"
+			]
+			icon: {
+				id: "deeperdarker:reinforced_echo_shard"
+			}
+			dependencies: [
+				"30BB2FDA1CC57F0C"
+			]
+			tasks: [
+				{
+					id: "0E02816402286C4F"
+					type: "advancement"
+					advancement: "deeperdarker:main/obtain_reinforced_echo_shard"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2ACD397C6CD5F667"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0823052FD08C391D"
+			x: 2.0d
+			y: 5.5d
+			shape: "rsquare"
+			title: "A Metropolis of Restless Souls"
+			description: [
+				"Find an Ancient City"
+			]
+			icon: {
+				id: "minecraft:deepslate_tiles"
+			}
+			dependencies: [
+				"022D552BB522CA78"
+			]
+			tasks: [
+				{
+					id: "05C059BAE01D310C"
+					type: "advancement"
+					advancement: "deeperdarker:main/find_ancient_city"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3A9EDD4A19266714"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "100951BAC2C4CF19"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "022D552BB522CA78"
+			x: 0.0d
+			y: 5.5d
+			title: "Sculk Story"
+			description: [
+				"You feel something pulling you toward the source..."
+			]
+			icon: {
+				id: "minecraft:sculk"
+			}
+			tasks: [
+				{
+					id: "1989A36D0F06EE73"
+					type: "advancement"
+					advancement: "deeperdarker:main/root"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0294771ABF16C817"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "115417B81003D86A"
+			x: 2.0d
+			y: 2.0d
+			title: "Echo Wood"
+			description: [
+				"A pale, glowing timber grown in the Echoing Forest."
+				""
+				"Obtain Echo Planks."
+			]
+			icon: {
+				id: "deeperdarker:echo_planks"
+			}
+			dependencies: [
+				"022D552BB522CA78"
+			]
+			tasks: [
+				{
+					id: "3CC26380D49676DF"
+					type: "item"
+					item: "deeperdarker:echo_planks"
+				}
+			]
+			rewards: [
+				{
+					id: "007AAB69AEAE7A52"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1DF7C5AADF43DF09"
+			x: 2.0d
+			y: 4.0d
+			title: "Blooming Wood"
+			description: [
+				"Grown in the Blooming Caverns."
+				""
+				"Obtain Bloom Planks."
+			]
+			icon: {
+				id: "deeperdarker:bloom_planks"
+			}
+			dependencies: [
+				"022D552BB522CA78"
+			]
+			tasks: [
+				{
+					id: "2FCDF789C7AACEF7"
+					type: "item"
+					item: "deeperdarker:bloom_planks"
+				}
+			]
+			rewards: [
+				{
+					id: "356F73120661D60A"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "094DD7435355027A"
+			x: 4.0d
+			y: 0.0d
+			title: "Gloomslate"
+			description: [
+				"A dark stone found deep in the Otherside."
+				""
+				"Obtain Gloomslate."
+			]
+			icon: {
+				id: "deeperdarker:gloomslate"
+			}
+			dependencies: [
+				"15F1A1E5A6214A50"
+			]
+			tasks: [
+				{
+					id: "3EEF513E8B59C156"
+					type: "item"
+					item: "deeperdarker:gloomslate"
+				}
+			]
+			rewards: [
+				{
+					id: "196D579D86120725"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3E8513538EBD22B1"
+			x: 4.0d
+			y: 2.0d
+			title: "Sculk Stone"
+			description: [
+				"Stone infused with sculk."
+				""
+				"Obtain Sculk Stone."
+			]
+			icon: {
+				id: "deeperdarker:sculk_stone"
+			}
+			dependencies: [
+				"15F1A1E5A6214A50"
+			]
+			tasks: [
+				{
+					id: "16E44DDCD953D34D"
+					type: "item"
+					item: "deeperdarker:sculk_stone"
+				}
+			]
+			rewards: [
+				{
+					id: "0FAECD93A4A11F34"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "15B975C74D764DCC"
+			x: 2.0d
+			y: -2.0d
+			title: "Ancient Compass"
+			description: [
+				"Points toward the nearest Ancient City."
+				""
+				"Obtain an Ancient Compass."
+			]
+			icon: {
+				id: "deeperdarker:ancient_compass"
+			}
+			dependencies: [
+				"0823052FD08C391D"
+			]
+			tasks: [
+				{
+					id: "12BFE929F7ED05C0"
+					type: "item"
+					item: "deeperdarker:ancient_compass"
+				}
+			]
+			rewards: [
+				{
+					id: "2A5A3D6927292FB3"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3FC7E1B6D3962BFC"
+			x: 10.0d
+			y: 0.0d
+			shape: "rsquare"
+			title: "Warden Axe"
+			description: [
+				"A blade cut from the Warden itself."
+				""
+				"Obtain a Warden Axe."
+			]
+			icon: {
+				id: "deeperdarker:warden_axe"
+			}
+			dependencies: [
+				"025DB92258374A2F"
+			]
+			tasks: [
+				{
+					id: "32A8AFC58150AD42"
+					type: "item"
+					item: "deeperdarker:warden_axe"
+				}
+			]
+			rewards: [
+				{
+					id: "397CD95DCCD98530"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "283C07F703A132AA"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "04E13D7845FBA56D"
+			x: 6.0d
+			y: 2.0d
+			shape: "rsquare"
+			title: "Soul Elytra"
+			description: [
+				"An upgraded elytra, forged from the depths."
+				""
+				"Obtain a Soul Elytra."
+			]
+			icon: {
+				id: "deeperdarker:soul_elytra"
+			}
+			dependencies: [
+				"23CF6F024D4620DD"
+			]
+			tasks: [
+				{
+					id: "134E7102B456BE19"
+					type: "item"
+					item: "deeperdarker:soul_elytra"
+				}
+			]
+			rewards: [
+				{
+					id: "3E2C9F4E7F49CCB7"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "3186FD7C076D5ADF"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "1602196D6F83CE56"
+			x: 12.0d
+			y: 10.0d
+			shape: "rsquare"
+			title: "Long Distance"
+			description: [
+				"Link two Sculk Transmitters together."
+				""
+				"Obtain a second Sculk Transmitter."
+			]
+			icon: {
+				id: "deeperdarker:sculk_transmitter"
+			}
+			dependencies: [
+				"3AEC1B787A9038A3"
+			]
+			tasks: [
+				{
+					id: "1642BF491DA34942"
+					type: "item"
+					item: "deeperdarker:sculk_transmitter"
+				}
+			]
+			rewards: [
+				{
+					id: "330B2F03C9ECF1DD"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "27A791A05F15BCCA"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,790 @@
+{
+	id: "2CA1F70A20C8B4F2"
+	group: ""
+	order_index: 69
+	filename: "applied_energistics_2"
+	title: "Applied Energistics 2"
+	icon: {
+		id: "ae2:controller"
+	}
+	default_quest_shape: ""
+	quests: [
+		{
+			id: "37074B6AC8209A45"
+			x: 6.0d
+			y: 17.0d
+			title: "Better Than Chests"
+			description: [
+				"Craft a Storage Cell"
+			]
+			icon: {
+				id: "ae2:item_storage_cell_64k"
+			}
+			dependencies: [
+				"06793FAC2E138EC8"
+			]
+			tasks: [
+				{
+					id: "1DC6DD7AEB65C378"
+					type: "advancement"
+					advancement: "ae2:main/storage_cell"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "25B4A93A308D0200"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3FB4A99B12DC79DB"
+			x: 14.0d
+			y: 2.0d
+			title: "Network Administrator"
+			description: [
+				"Reach 2048 channels using devices on a network."
+			]
+			icon: {
+				id: "ae2:fluix_smart_dense_cable"
+			}
+			dependencies: [
+				"01D8A77074E6BA3B"
+			]
+			tasks: [
+				{
+					id: "07F1C790E7AD6700"
+					type: "advancement"
+					advancement: "ae2:main/network3"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "202037B6C4E7DB33"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3A77BD186611431E"
+			x: 8.0d
+			y: 12.0d
+			title: "Crafting Maestro"
+			description: [
+				"Craft a Pattern Encoding Terminal"
+			]
+			icon: {
+				id: "ae2:pattern_encoding_terminal"
+			}
+			dependencies: [
+				"1F910FABCF3B1AD2"
+			]
+			tasks: [
+				{
+					id: "006B037CBF9BFCF8"
+					type: "advancement"
+					advancement: "ae2:main/pattern_encoding_terminal"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0DD1FD1D9A9DDA21"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "19156B80A37C3F5D"
+			x: 10.0d
+			y: 12.0d
+			title: "Next Gen Crafting"
+			description: [
+				"Craft a Crafting Unit"
+			]
+			icon: {
+				id: "ae2:64k_crafting_storage"
+			}
+			dependencies: [
+				"3A77BD186611431E"
+			]
+			tasks: [
+				{
+					id: "08A2459C28303FA0"
+					type: "advancement"
+					advancement: "ae2:main/crafting_cpu"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "144A31823FE2B1BA"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "06793FAC2E138EC8"
+			x: 4.0d
+			y: 14.5d
+			title: "Networking Switchboard"
+			description: [
+				"Craft a Controller"
+			]
+			icon: {
+				id: "ae2:controller"
+			}
+			dependencies: [
+				"2C0C13F152767D3C"
+			]
+			tasks: [
+				{
+					id: "25A4CBF4A84110F7"
+					type: "advancement"
+					advancement: "ae2:main/controller"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1DC4BB4276ED7AEA"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "01D8A77074E6BA3B"
+			x: 12.0d
+			y: 2.0d
+			title: "Network Engineer"
+			description: [
+				"Reach 128 channels using devices on a network."
+			]
+			icon: {
+				id: "ae2:fluix_smart_cable"
+			}
+			dependencies: [
+				"2D897B306F5473EF"
+			]
+			tasks: [
+				{
+					id: "3197D70EE590AAC7"
+					type: "advancement"
+					advancement: "ae2:main/network2"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "314ABF8D15AE2D6F"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3CF17F921F49AA13"
+			x: 12.0d
+			y: 4.0d
+			title: "Quantum Tunneling"
+			description: [
+				"Craft a Quantum Link"
+			]
+			icon: {
+				id: "ae2:quantum_link"
+			}
+			dependencies: [
+				"0702112F362F564D"
+			]
+			tasks: [
+				{
+					id: "26A3A721042AD521"
+					type: "advancement"
+					advancement: "ae2:main/qnb"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0047D15C9FD1C241"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1B68939A14F50792"
+			x: 10.0d
+			y: 0.0d
+			title: "Network Aesthetics"
+			description: [
+				"Craft a Cable Facade"
+			]
+			icon: {
+				id: "ae2:facade"
+			}
+			dependencies: [
+				"0C136FE27CAD2EA5"
+			]
+			tasks: [
+				{
+					id: "27DF7DB1F94CD02D"
+					type: "advancement"
+					advancement: "ae2:main/facade"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0592BB115E3D772A"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2C0C13F152767D3C"
+			x: 2.0d
+			y: 14.5d
+			title: "Unknown Technology"
+			description: [
+				"Find all Processor Presses"
+			]
+			icon: {
+				id: "ae2:logic_processor_press"
+			}
+			dependencies: [
+				"08E5D1B787BB5940"
+			]
+			tasks: [
+				{
+					id: "29F8494AB718BAE3"
+					type: "advancement"
+					advancement: "ae2:main/presses"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1D6305C81C290477"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "19A6BB763225049E"
+			x: 6.0d
+			y: 14.0d
+			title: "Network Diagnostics"
+			description: [
+				"Craft a Network Tool"
+			]
+			icon: {
+				id: "ae2:network_tool"
+			}
+			dependencies: [
+				"06793FAC2E138EC8"
+			]
+			tasks: [
+				{
+					id: "3D2C65FE1C75BADA"
+					type: "advancement"
+					advancement: "ae2:main/network_tool"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1A436377CA5E5E73"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2B1C2FCE81886989"
+			x: 6.0d
+			y: 5.5d
+			title: "Unnatural"
+			description: [
+				"Create Fluix Crystals"
+			]
+			icon: {
+				id: "ae2:fluix_crystal"
+			}
+			dependencies: [
+				"1E674FDADC05E742"
+			]
+			tasks: [
+				{
+					id: "2B7EF15F83F2EE25"
+					type: "advancement"
+					advancement: "ae2:main/fluix"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "35134D61E0226E0F"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1A229FBCA47B1E41"
+			x: 12.0d
+			y: 16.0d
+			title: "To boldly go"
+			description: [
+				"Get stored in a spatial storage cell"
+			]
+			icon: {
+				id: "ae2:spatial_cell_component_128"
+			}
+			dependencies: [
+				"1C50FB3C64334969"
+			]
+			tasks: [
+				{
+					id: "2AE681D3C50B2E95"
+					type: "advancement"
+					advancement: "ae2:main/spatial_explorer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2B18B742CED8E4B2"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2332BFAD90306684"
+			x: 8.0d
+			y: 16.0d
+			title: "Storage Cell Shuffle"
+			description: [
+				"Craft an IO Port"
+			]
+			icon: {
+				id: "ae2:io_port"
+			}
+			dependencies: [
+				"37074B6AC8209A45"
+			]
+			tasks: [
+				{
+					id: "31DF3B897C0B092B"
+					type: "advancement"
+					advancement: "ae2:main/ioport"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2A41FFCF4891C42A"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0702112F362F564D"
+			x: 10.0d
+			y: 4.0d
+			title: "Point to Point Networking"
+			description: [
+				"Craft a P2P Tunnel"
+			]
+			icon: {
+				id: "ae2:me_p2p_tunnel"
+			}
+			dependencies: [
+				"0C136FE27CAD2EA5"
+			]
+			tasks: [
+				{
+					id: "2C3E51B81389D1DE"
+					type: "advancement"
+					advancement: "ae2:main/p2p"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2F4A7D58BB3C2343"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0C136FE27CAD2EA5"
+			x: 8.0d
+			y: 3.0d
+			title: "Fluix Energy Connection"
+			description: [
+				"Craft ME Glass Cable"
+			]
+			icon: {
+				id: "ae2:fluix_glass_cable"
+			}
+			dependencies: [
+				"2B1C2FCE81886989"
+			]
+			tasks: [
+				{
+					id: "1C7B77C572B7110F"
+					type: "advancement"
+					advancement: "ae2:main/glass_cable"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2E3EFB7139417670"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0A23A7B0C9EE9959"
+			x: 12.0d
+			y: 6.0d
+			title: "Recursive Networking"
+			description: [
+				"Place a Storage Bus on an Interface."
+			]
+			icon: {
+				id: "ae2:interface"
+			}
+			dependencies: [
+				"3F5C4FE1B8780602"
+			]
+			tasks: [
+				{
+					id: "047E79FBD229D8DA"
+					type: "advancement"
+					advancement: "ae2:main/recursive"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "34C303059655870E"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1FE5BFE7EE074932"
+			x: 4.0d
+			y: 10.0d
+			title: "Meteorite Hunter"
+			description: [
+				"Craft a Meteorite Compass"
+			]
+			icon: {
+				id: "ae2:meteorite_compass"
+			}
+			dependencies: [
+				"3377630792474272"
+			]
+			tasks: [
+				{
+					id: "19A1D5478ECB715A"
+					type: "advancement"
+					advancement: "ae2:main/compass"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "05EA8F9061E7A062"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1E674FDADC05E742"
+			x: 4.0d
+			y: 5.5d
+			title: "Shocking"
+			description: [
+				"Charge Quartz with a Charger"
+			]
+			icon: {
+				id: "ae2:charged_certus_quartz_crystal"
+			}
+			dependencies: [
+				"3377630792474272"
+			]
+			tasks: [
+				{
+					id: "35241D7131195DDC"
+					type: "advancement"
+					advancement: "ae2:main/charged_quartz"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "16B8B5BFD7E6353A"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1F910FABCF3B1AD2"
+			x: 6.0d
+			y: 12.0d
+			title: "A (Much) Bigger Table"
+			description: [
+				"Craft a Crafting Terminal"
+			]
+			icon: {
+				id: "ae2:crafting_terminal"
+			}
+			dependencies: [
+				"06793FAC2E138EC8"
+			]
+			tasks: [
+				{
+					id: "06FEB7EAE7101A1D"
+					type: "advancement"
+					advancement: "ae2:main/crafting_terminal"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2AE5CFF9CDDFB91C"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2D897B306F5473EF"
+			x: 10.0d
+			y: 2.0d
+			title: "Network Apprentice"
+			description: [
+				"Reach 8 channels using devices on a network."
+			]
+			icon: {
+				id: "ae2:fluix_covered_cable"
+			}
+			dependencies: [
+				"0C136FE27CAD2EA5"
+			]
+			tasks: [
+				{
+					id: "10F8491127C32FA5"
+					type: "advancement"
+					advancement: "ae2:main/network1"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "273E1BA69E153E08"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3F5C4FE1B8780602"
+			x: 10.0d
+			y: 6.0d
+			title: "Limitless Potential"
+			description: [
+				"Craft a Storage Bus"
+			]
+			icon: {
+				id: "ae2:storage_bus"
+			}
+			dependencies: [
+				"0C136FE27CAD2EA5"
+			]
+			tasks: [
+				{
+					id: "32E8817FBB20EDD2"
+					type: "advancement"
+					advancement: "ae2:main/storage_bus"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3077A135E07F2C14"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "04B38F395E71E591"
+			x: 8.0d
+			y: 8.0d
+			title: "Accelerator is an understatement"
+			description: [
+				"Craft a Crystal Growth Accelerator"
+			]
+			icon: {
+				id: "ae2:growth_accelerator"
+			}
+			dependencies: [
+				"2B1C2FCE81886989"
+			]
+			tasks: [
+				{
+					id: "3905D950BBF8FF62"
+					type: "advancement"
+					advancement: "ae2:main/growth_accelerator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1309DBFB03D98F47"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3377630792474272"
+			x: 2.0d
+			y: 7.75d
+			title: "It's Chargin' Time !"
+			description: [
+				"Craft a Charger"
+			]
+			icon: {
+				id: "ae2:charger"
+			}
+			dependencies: [
+				"08E5D1B787BB5940"
+			]
+			tasks: [
+				{
+					id: "3505F53D869C9E28"
+					type: "advancement"
+					advancement: "ae2:main/charger"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0D5FA14852FC31A8"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "08E5D1B787BB5940"
+			x: 0.0d
+			y: 11.125d
+			title: "Applied Energistics"
+			description: [
+				"When a chest is simply not enough. Acquire Copper to start your AE2 adventure."
+			]
+			icon: {
+				id: "ae2:certus_quartz_crystal"
+			}
+			tasks: [
+				{
+					id: "1750B5DF4D0A6C21"
+					type: "advancement"
+					advancement: "ae2:main/root"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "22D1E3A0FE8B7AB4"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1C50FB3C64334969"
+			x: 10.0d
+			y: 16.0d
+			title: "Spatial Coordination"
+			description: [
+				"Craft a Spatial IO Port"
+			]
+			icon: {
+				id: "ae2:spatial_io_port"
+			}
+			dependencies: [
+				"2332BFAD90306684"
+			]
+			tasks: [
+				{
+					id: "2587D160CACB96CB"
+					type: "advancement"
+					advancement: "ae2:main/spatial_ioport"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0E41D7D35A564F7B"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "119B15D9B7C56766"
+			x: 8.0d
+			y: 18.0d
+			title: "Storage Nomad"
+			description: [
+				"Craft a Portable Cell"
+			]
+			icon: {
+				id: "ae2:portable_item_cell_1k"
+			}
+			dependencies: [
+				"37074B6AC8209A45"
+			]
+			tasks: [
+				{
+					id: "007A53129EC99F88"
+					type: "advancement"
+					advancement: "ae2:main/portable_cell"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "042B4F6977E4531B"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+	]
+}

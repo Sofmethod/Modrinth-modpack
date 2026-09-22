@@ -1153,6 +1153,18 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "5f2247a44360d6e3774a59bd09fda6d9d17485e61cee75a6fe6348c8ce75786c"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/applied_energistics_2.snbt"
+hash = "460e7db610c1d1df37a048f0509815fd5455e5071fd5dcad7a43e2678de36a15"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/deeper_and_darker.snbt"
+hash = "5b1461a2f198890e5cf0c50be9f7f72e2bbe6bea116c148439346fefcc0e40ce"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mekanism.snbt"
+hash = "8e8bc610912a538745b2caa443f7cb9b9b200e7540e8343d9a51187741ceb5e6"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/minecraft_comes_alive.snbt"
 hash = "01df2164556d36fb9a465126b71bbc58bf02331f406b97be672a970cecdc8abb"
 

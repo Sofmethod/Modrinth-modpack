@@ -1,0 +1,3631 @@
+{
+	id: "17C98DE4174CF319"
+	group: ""
+	order_index: 68
+	filename: "mekanism"
+	title: "Mekanism"
+	icon: {
+		id: "mekanism:enrichment_chamber"
+	}
+	default_quest_shape: ""
+	quests: [
+		{
+			id: "02FDEB7445323EA0"
+			x: 12.0d
+			y: 78.25d
+			shape: "rsquare"
+			title: "Continue Purifying"
+			description: [
+				"Craft a Purification Chamber and make even more from less!"
+			]
+			icon: {
+				id: "mekanism:purification_chamber"
+			}
+			dependencies: [
+				"1C1D973BE66E4754"
+			]
+			tasks: [
+				{
+					id: "3E98CDDB81227B4F"
+					type: "advancement"
+					advancement: "mekanism:purification_chamber"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "145721CC3A04B486"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "21872D51B3E09D36"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "236EDDD1E1A8C4E8"
+			x: 8.0d
+			y: -11.75d
+			title: "You Could Fit Your Whole House In There"
+			description: [
+				"Create a bin to store large amounts of one item"
+			]
+			icon: {
+				id: "mekanism:basic_bin"
+			}
+			dependencies: [
+				"18314D59CB9AD756"
+			]
+			tasks: [
+				{
+					id: "0CF11B735759A20A"
+					type: "advancement"
+					advancement: "mekanism:simple_mass_storage"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "08E0B5C9DB5B7140"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "22D3B72F674624A5"
+			x: 16.0d
+			y: 34.25d
+			title: "So Much More Than a Monitor"
+			description: [
+				"Wait this thing has HOW MANY crafting windows?"
+			]
+			icon: {
+				id: "mekanism:qio_dashboard"
+			}
+			dependencies: [
+				"0A57A5615AE56D3F"
+			]
+			tasks: [
+				{
+					id: "18636D6DB3E2FEC4"
+					type: "advancement"
+					advancement: "mekanism:qio_dashboard"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3C104DF158EA36E1"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "13B67193A9D8583B"
+			x: 10.0d
+			y: 68.25d
+			shape: "rsquare"
+			title: "Pick and Place"
+			description: [
+				"Filter which items you are sending to where"
+			]
+			icon: {
+				id: "mekanism:logistical_sorter"
+			}
+			dependencies: [
+				"12658DD6FE73AE3C"
+			]
+			tasks: [
+				{
+					id: "0CE90708741B4592"
+					type: "advancement"
+					advancement: "mekanism:logistical_sorter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1E98375627DCB389"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "3A94DB13BA315E9A"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "2BB7C3E29A3DEA24"
+			x: 10.0d
+			y: -1.75d
+			title: "Hydrogen Powered Flight"
+			description: [
+				"Use a Jetpack to take to the skies"
+			]
+			icon: {
+				id: "mekanism:jetpack"
+			}
+			dependencies: [
+				"3EC99F1522AA440C"
+			]
+			tasks: [
+				{
+					id: "0043930D6D258655"
+					type: "advancement"
+					advancement: "mekanism:hydrogen_powered_flight"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0CB3012B2F217A3D"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3DAFAFA9AA5AC917"
+			x: 18.0d
+			y: 34.25d
+			shape: "rsquare"
+			title: "Who Needs Backpacks?"
+			description: [
+				"Craft a Portable QIO Dashboard"
+			]
+			icon: {
+				id: "mekanism:portable_qio_dashboard"
+			}
+			dependencies: [
+				"22D3B72F674624A5"
+			]
+			tasks: [
+				{
+					id: "1C70AB09069E3D35"
+					type: "advancement"
+					advancement: "mekanism:portable_qio_dashboard"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "22F1998D8FC88F72"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "06650BCC6B187E63"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "18314D59CB9AD756"
+			x: 6.0d
+			y: -17.75d
+			title: "Tricking a Rock Into Thinking"
+			description: [
+				"Craft a Basic Control Circuit"
+			]
+			icon: {
+				id: "mekanism:basic_control_circuit"
+			}
+			dependencies: [
+				"16F461A07D853B24"
+			]
+			tasks: [
+				{
+					id: "1B579F83F7C13920"
+					type: "advancement"
+					advancement: "mekanism:basic_control_circuit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "092D8B9B93091816"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "343EE7A5E79DBEC8"
+			x: 12.0d
+			y: 23.25d
+			title: "Needs More Speeeeed!"
+			description: [
+				"Craft an Atomic Disassembler"
+			]
+			icon: {
+				id: "mekanism:atomic_disassembler"
+			}
+			dependencies: [
+				"13CD8FD9EA454819"
+			]
+			tasks: [
+				{
+					id: "214D67282A7C4219"
+					type: "advancement"
+					advancement: "mekanism:disassembler"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3C1B65277F9A2950"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "00AAC50AB964E3CE"
+			x: 12.0d
+			y: 54.25d
+			title: "Mmmmmm, Crispy!"
+			description: [
+				"Die by Laser"
+			]
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			dependencies: [
+				"2D15D9FF519904B0"
+			]
+			tasks: [
+				{
+					id: "0F166DA271F3157A"
+					type: "advancement"
+					advancement: "mekanism:laser_death"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2A6A4F94620140DB"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2CF261F0CFE9AF7A"
+			x: 8.0d
+			y: 62.25d
+			title: "Just Like A Straw"
+			description: [
+				"Craft a Mechanical Pipe"
+			]
+			icon: {
+				id: "mekanism:basic_mechanical_pipe"
+			}
+			dependencies: [
+				"25BC3719E8D69017"
+			]
+			tasks: [
+				{
+					id: "2F04A1F7854B447E"
+					type: "advancement"
+					advancement: "mekanism:fluid_transport"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0D0277BEE13FD315"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "26EEBD0D90CA9C86"
+			x: 12.0d
+			y: 52.25d
+			title: "It's pulling us in!"
+			description: [
+				"Tractor beams pull in the drops of blocks they break"
+			]
+			icon: {
+				id: "mekanism:laser_tractor_beam"
+			}
+			dependencies: [
+				"2D15D9FF519904B0"
+			]
+			tasks: [
+				{
+					id: "2B8C0B54A148A680"
+					type: "advancement"
+					advancement: "mekanism:auto_collection"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3AD85D80230F9EB4"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "211BA7345F91CBC5"
+			x: 12.0d
+			y: 80.25d
+			shape: "rsquare"
+			title: "Look, Don't Eat"
+			description: [
+				"Create some cake that must not be eaten"
+			]
+			icon: {
+				id: "mekanism:yellow_cake_uranium"
+			}
+			dependencies: [
+				"1C1D973BE66E4754"
+			]
+			tasks: [
+				{
+					id: "0E7641C6F0EE4222"
+					type: "advancement"
+					advancement: "mekanism:yellow_cake"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "17197B3C73CA5FF1"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "02C75BDF17DB9CBD"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "3BFECB451DD796F8"
+			x: 4.0d
+			y: -25.75d
+			shape: "rsquare"
+			title: "Cleaning Gauges"
+			description: [
+				"Use a Gauge Dropper on any Gauge in a Mekanism GUI"
+			]
+			icon: {
+				id: "mekanism:gauge_dropper"
+			}
+			dependencies: [
+				"34D01942E972E101"
+			]
+			tasks: [
+				{
+					id: "28C1E9291334BA27"
+					type: "advancement"
+					advancement: "mekanism:cleaning_gauges"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "101BD952C05A1E7F"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "150C15C5CEFDA045"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "1F7E2F26CC32D80B"
+			x: 10.0d
+			y: 74.25d
+			title: "Save it for Later"
+			description: [
+				"Build an Energy Cube to store your excess power"
+			]
+			icon: {
+				id: "mekanism:basic_energy_cube"
+			}
+			dependencies: [
+				"10C39D56BA35C6A1"
+			]
+			tasks: [
+				{
+					id: "0E20AF8969D75A95"
+					type: "advancement"
+					advancement: "mekanism:energy_cube"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "35B095F783D022CF"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "01E0ABA6C227FA5E"
+			x: 8.0d
+			y: 64.25d
+			title: "Spread The Warmth"
+			description: [
+				"Craft a Thermodynamic Conductor"
+			]
+			icon: {
+				id: "mekanism:basic_thermodynamic_conductor"
+			}
+			dependencies: [
+				"25BC3719E8D69017"
+			]
+			tasks: [
+				{
+					id: "08F7DBE61817CF37"
+					type: "advancement"
+					advancement: "mekanism:heat_transport"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "16EA691505BFFB76"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "018589C81D3B4278"
+			x: 8.0d
+			y: -17.75d
+			shape: "rsquare"
+			title: "Your Distinctiveness Will Be Added to Our Own"
+			description: [
+				"Craft any tier of Installer to upgrade your factories in place"
+			]
+			icon: {
+				id: "mekanism:basic_tier_installer"
+			}
+			dependencies: [
+				"18314D59CB9AD756"
+			]
+			tasks: [
+				{
+					id: "3B62B38860CA02A6"
+					type: "advancement"
+					advancement: "mekanism:installer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "106B1718A62D10AA"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "0D19075FE5D63B6B"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "24E655BAC5416EDB"
+			x: 8.0d
+			y: -23.75d
+			title: "Woop Woop Woop!"
+			description: [
+				"Alarms are loud, especially the industrial kind"
+			]
+			icon: {
+				id: "mekanism:industrial_alarm"
+			}
+			dependencies: [
+				"18314D59CB9AD756"
+			]
+			tasks: [
+				{
+					id: "04E87F60B1CFEF03"
+					type: "advancement"
+					advancement: "mekanism:alarm"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1540934BE7DA4A24"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0A57A5615AE56D3F"
+			x: 14.0d
+			y: 36.25d
+			title: "Wait, Where Are All The Cables?!"
+			description: [
+				"Create a Quantum Item Orchestration Drive Array to store things on another plane of existence"
+			]
+			icon: {
+				id: "mekanism:qio_drive_array"
+			}
+			dependencies: [
+				"0C476576E4662633"
+			]
+			tasks: [
+				{
+					id: "0A3C091E2F7C4BC4"
+					type: "advancement"
+					advancement: "mekanism:qio_drive_array"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "13054F6DBE3C6149"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "01A42D802442BDB1"
+			x: 18.0d
+			y: 2.25d
+			shape: "hexagon"
+			title: "Alchemy, But Make It Sciencey"
+			description: [
+				"Craft an Antiprotonic Nucleosynthesizer and don't worry if you can't pronounce the name"
+			]
+			icon: {
+				id: "mekanism:antiprotonic_nucleosynthesizer"
+			}
+			dependencies: [
+				"16C74D9443D88ED6"
+			]
+			tasks: [
+				{
+					id: "2EFD0334CBFF181C"
+					type: "advancement"
+					advancement: "mekanism:nucleosynthesizer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1D4E6D1AC3E1D626"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 2
+					}
+				}
+				{
+					id: "2D95D1F9CDA52FB8"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "2D15D9FF519904B0"
+			x: 10.0d
+			y: 54.25d
+			title: "Pew Pew!"
+			description: [
+				"Craft a Laser"
+			]
+			icon: {
+				id: "mekanism:laser"
+			}
+			dependencies: [
+				"35FE6F647D6C7393"
+			]
+			tasks: [
+				{
+					id: "07F159323BD40B30"
+					type: "advancement"
+					advancement: "mekanism:laser"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "344B8D651FAD3CF6"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "16F461A07D853B24"
+			x: 4.0d
+			y: 25.75d
+			title: "A Metallur-what?"
+			description: [
+				"Craft a Metallurgic Infuser"
+			]
+			icon: {
+				id: "mekanism:metallurgic_infuser"
+			}
+			dependencies: [
+				"34D01942E972E101"
+			]
+			tasks: [
+				{
+					id: "3D05B9A649D53B69"
+					type: "advancement"
+					advancement: "mekanism:metallurgic_infuser"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "20295F300A11FEB8"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "16C74D9443D88ED6"
+			x: 16.0d
+			y: 2.25d
+			title: "Impossible Material"
+			description: [
+				"Create matter that shouldn't be able to exist here"
+			]
+			icon: {
+				id: "mekanism:pellet_antimatter"
+			}
+			dependencies: [
+				"131AC177E40C382D"
+			]
+			tasks: [
+				{
+					id: "0171077DEE345C6F"
+					type: "advancement"
+					advancement: "mekanism:antimatter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "38D063BE78ED5B37"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "01123BB67E522070"
+			x: 16.0d
+			y: 10.25d
+			shape: "hexagon"
+			title: "Villager Electroshock Therapy?"
+			description: [
+				"Be the origin story for a villager's villain arc"
+			]
+			icon: {
+				id: "minecraft:villager_spawn_egg"
+			}
+			dependencies: [
+				"131AC177E40C382D"
+			]
+			tasks: [
+				{
+					id: "16BAF947D1AF20CA"
+					type: "advancement"
+					advancement: "mekanism:sps_experiment_villager"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0C80679C26DD3E09"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 2
+					}
+				}
+				{
+					id: "38355F1811A615C2"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "21C4431C03E1A5B0"
+			x: 12.0d
+			y: 28.75d
+			shape: "rsquare"
+			title: "A New Best Friend!"
+			description: [
+				"Craft and place a Robit on a Chargepad"
+			]
+			icon: {
+				id: "mekanism:robit"
+			}
+			dependencies: [
+				"13CD8FD9EA454819"
+			]
+			tasks: [
+				{
+					id: "2B14894D44D3766A"
+					type: "advancement"
+					advancement: "mekanism:robit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3C897557AB3E5D3B"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "1A0BA3AC6D5FDD56"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "364D9D01563873A8"
+			x: 10.0d
+			y: 84.25d
+			title: "Slurp Slurp!"
+			description: [
+				"Craft an Electric Pump in order to automatically 'suck up' fluids"
+			]
+			icon: {
+				id: "mekanism:electric_pump"
+			}
+			dependencies: [
+				"10C39D56BA35C6A1"
+			]
+			tasks: [
+				{
+					id: "208083AC9B92D2A8"
+					type: "advancement"
+					advancement: "mekanism:pump"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2B7A75919C973603"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "35FE6F647D6C7393"
+			x: 8.0d
+			y: 44.5d
+			title: "Make it Stronger"
+			description: [
+				"Diamonds make everything better!"
+			]
+			icon: {
+				id: "mekanism:alloy_reinforced"
+			}
+			dependencies: [
+				"1809AB81F964F104"
+			]
+			tasks: [
+				{
+					id: "20059F1C3231B9BE"
+					type: "advancement"
+					advancement: "mekanism:reinforced_alloy"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2135EF4483566346"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0B670319FDA5690D"
+			x: 8.0d
+			y: 58.25d
+			title: "Under Pressure"
+			description: [
+				"Craft a Pressurized Tube"
+			]
+			icon: {
+				id: "mekanism:basic_pressurized_tube"
+			}
+			dependencies: [
+				"25BC3719E8D69017"
+			]
+			tasks: [
+				{
+					id: "27C3EB42CF50F980"
+					type: "advancement"
+					advancement: "mekanism:chemical_transport"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "268F75DE7F478C29"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0EAC63B9A2E4BF5F"
+			x: 12.0d
+			y: 86.25d
+			title: "Moving Day!"
+			description: [
+				"Use a Cardboard Box to move another block"
+			]
+			icon: {
+				id: "mekanism:cardboard_box"
+			}
+			dependencies: [
+				"2F7FEBFC0347D84C"
+			]
+			tasks: [
+				{
+					id: "2451536A4D3E72AB"
+					type: "advancement"
+					advancement: "mekanism:moving_blocks"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0F06BB668B61D059"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1445C1DAEDE8217C"
+			x: 16.0d
+			y: 24.25d
+			shape: "hexagon"
+			title: "True Dedication"
+			description: [
+				"Install the max number of all modules in the MekaSuit and Meka-Tool"
+			]
+			icon: {
+				id: "mekanism:mekasuit_bodyarmor"
+			}
+			dependencies: [
+				"13B95731C987BF8B"
+			]
+			tasks: [
+				{
+					id: "26FA675312E87BC1"
+					type: "advancement"
+					advancement: "mekanism:upgraded_mekasuit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "04EC9F170F0C937E"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 2
+					}
+				}
+				{
+					id: "3D7F2F89AE9B1563"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "08E5C7E1DE20DF89"
+			x: 12.0d
+			y: 48.25d
+			title: "The Desk Job"
+			description: [
+				"Create a Security Desk to more easily secure your machines"
+			]
+			icon: {
+				id: "mekanism:security_desk"
+			}
+			dependencies: [
+				"185A418BAA8ADE22"
+			]
+			tasks: [
+				{
+					id: "1B088BC3AAAC9D14"
+					type: "advancement"
+					advancement: "mekanism:machine_security"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "08AF69BDD30907F3"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2F7FEBFC0347D84C"
+			x: 10.0d
+			y: 86.25d
+			title: "Cut Cut Cut"
+			description: [
+				"Craft a Precision Sawmill"
+			]
+			icon: {
+				id: "mekanism:precision_sawmill"
+			}
+			dependencies: [
+				"10C39D56BA35C6A1"
+			]
+			tasks: [
+				{
+					id: "32828989B4D24691"
+					type: "advancement"
+					advancement: "mekanism:sawmill"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1EA0F5260D2DDDE4"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "236C81CC14C5E97D"
+			x: 14.0d
+			y: 46.25d
+			shape: "hexagon"
+			title: "Stabilizing The Universe"
+			description: [
+				"Craft a Dimensional Stabilizer and an Anchor Upgrade"
+			]
+			icon: {
+				id: "mekanism:dimensional_stabilizer"
+			}
+			dependencies: [
+				"2B4A39DF4A0592D7"
+			]
+			tasks: [
+				{
+					id: "0134AD152F97FD48"
+					type: "advancement"
+					advancement: "mekanism:stabilizing_chunks"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "02F81DB35480F135"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 2
+					}
+				}
+				{
+					id: "25E46578B0ADFCA2"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "1FDBDD890426EBD8"
+			x: 16.0d
+			y: 28.25d
+			title: "Replace With Stone"
+			description: [
+				"Preventing holes in the ground since 2021"
+			]
+			icon: {
+				id: "mekanism:upgrade_stone_generator"
+			}
+			dependencies: [
+				"3314F9EA348962D7"
+			]
+			tasks: [
+				{
+					id: "20AA21AC462CF7B3"
+					type: "advancement"
+					advancement: "mekanism:stone_generator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "177A87A47B76083F"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0200C7A653E5E1F4"
+			x: 16.0d
+			y: 4.25d
+			shape: "hexagon"
+			title: "Experimenting on Creepers"
+			description: [
+				"Phase shift a creeper to make it supercritically charged"
+			]
+			icon: {
+				id: "minecraft:creeper_head"
+			}
+			dependencies: [
+				"131AC177E40C382D"
+			]
+			tasks: [
+				{
+					id: "022CC1B98DE009FB"
+					type: "advancement"
+					advancement: "mekanism:sps_experiment_creeper"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "08D47D7D9EAA3CD7"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 2
+					}
+				}
+				{
+					id: "2D2C6D7F4EA2A894"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "1866CBEABF9586B2"
+			x: 10.0d
+			y: 82.25d
+			title: "Liquefy Then Drink"
+			description: [
+				"Craft a Nutritional Liquifier to liquefy your food"
+			]
+			icon: {
+				id: "mekanism:nutritional_liquifier"
+			}
+			dependencies: [
+				"10C39D56BA35C6A1"
+			]
+			tasks: [
+				{
+					id: "1CFD85FB39BAF694"
+					type: "advancement"
+					advancement: "mekanism:liquifier"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1FB42FA66FD56091"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "022C55633DACF081"
+			x: 16.0d
+			y: 44.25d
+			title: "Beam Me Up, Scotty"
+			description: [
+				"Craft a Portable Teleporter"
+			]
+			icon: {
+				id: "mekanism:portable_teleporter"
+			}
+			dependencies: [
+				"05C9370FBC72C321"
+			]
+			tasks: [
+				{
+					id: "14B22F455730448E"
+					type: "advancement"
+					advancement: "mekanism:portable_teleporter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3219BD9D5DC4F19A"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0AD09757AE23ADD5"
+			x: 12.0d
+			y: 76.25d
+			title: "Infusing Efficiency"
+			description: [
+				"Enrich your infusion inputs to increase their efficiency"
+			]
+			icon: {
+				id: "mekanism:enriched_redstone"
+			}
+			dependencies: [
+				"1C1D973BE66E4754"
+			]
+			tasks: [
+				{
+					id: "15A7ABBB5E452281"
+					type: "advancement"
+					advancement: "mekanism:infusing_efficiency"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2ABD7162DC3F74F6"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "25BD4F3CD4CAE2E1"
+			x: 14.0d
+			y: 22.25d
+			shape: "rsquare"
+			title: "Mekanist"
+			description: [
+				"Protect yourself with a complete MekaSuit and a Meka-Tool"
+			]
+			icon: {
+				id: "mekanism:mekasuit_bodyarmor"
+			}
+			dependencies: [
+				"343EE7A5E79DBEC8"
+			]
+			tasks: [
+				{
+					id: "18DF97712A7C697E"
+					type: "advancement"
+					advancement: "mekanism:mekasuit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "305651B3231EB32B"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "3107ABFDAB914B20"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "12658DD6FE73AE3C"
+			x: 8.0d
+			y: 68.25d
+			title: "Conveyors Are So Yesterday"
+			description: [
+				"Craft a Logistical Transporter"
+			]
+			icon: {
+				id: "mekanism:basic_logistical_transporter"
+			}
+			dependencies: [
+				"25BC3719E8D69017"
+			]
+			tasks: [
+				{
+					id: "1A3A9FF00C8F5736"
+					type: "advancement"
+					advancement: "mekanism:item_transport"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0D23AD6EB7A6D5D7"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "131AC177E40C382D"
+			x: 14.0d
+			y: 6.25d
+			title: "Supercritical Phase Shifting?"
+			description: [
+				"This thing doesn't seem safe"
+			]
+			icon: {
+				id: "mekanism:sps_casing"
+			}
+			dependencies: [
+				"399F5946C2C90063"
+			]
+			tasks: [
+				{
+					id: "2B00173A403F4480"
+					type: "advancement"
+					advancement: "mekanism:sps"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2C9A7F4FA5494DEE"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "05C9370FBC72C321"
+			x: 14.0d
+			y: 44.25d
+			title: "Speedy Thing Goes In, Speedy Thing Comes Out"
+			description: [
+				"Create and travel through a Teleporter"
+			]
+			icon: {
+				id: "mekanism:teleporter"
+			}
+			dependencies: [
+				"0C476576E4662633"
+			]
+			tasks: [
+				{
+					id: "2D72E90770682847"
+					type: "advancement"
+					advancement: "mekanism:teleporter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "306ADB0E4B6A62AE"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2654AB68C9EB4C5D"
+			x: 16.0d
+			y: 78.25d
+			shape: "hexagon"
+			title: "The Most Bang for Your Buck"
+			description: [
+				"Craft a Chemical Crystallizer, Dissolution Chamber and Washer"
+			]
+			icon: {
+				id: "mekanism:chemical_crystallizer"
+			}
+			dependencies: [
+				"1DFA9B703E3132AE"
+			]
+			tasks: [
+				{
+					id: "3271778F448EE61A"
+					type: "advancement"
+					advancement: "mekanism:chemical_crystallizer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1D8667F9D07081EE"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 2
+					}
+				}
+				{
+					id: "1A220B129F08E1D9"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "3314F9EA348962D7"
+			x: 14.0d
+			y: 27.25d
+			shape: "rsquare"
+			title: "Trapped Inside"
+			description: [
+				"Turn your best friend into a Digital Miner"
+			]
+			icon: {
+				id: "mekanism:digital_miner"
+			}
+			dependencies: [
+				"21C4431C03E1A5B0"
+			]
+			tasks: [
+				{
+					id: "170129CEB0616D56"
+					type: "advancement"
+					advancement: "mekanism:digital_miner"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "143C4D6459274591"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "34FDBB570F464DC5"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "10C39D56BA35C6A1"
+			x: 8.0d
+			y: 80.25d
+			title: "The Perfect Foundation"
+			description: [
+				"Used in even the most advanced machines"
+			]
+			icon: {
+				id: "mekanism:steel_casing"
+			}
+			dependencies: [
+				"25BC3719E8D69017"
+			]
+			tasks: [
+				{
+					id: "2B2387EBA6B6B8AE"
+					type: "advancement"
+					advancement: "mekanism:steel_casing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "21F8B3AC73F39E5F"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0F4BFF05E2971A90"
+			x: 18.0d
+			y: 32.25d
+			title: "High Density Storage"
+			description: [
+				"Increase the storage bandwidth of your QIO Drive"
+			]
+			icon: {
+				id: "mekanism:qio_drive_hyper_dense"
+			}
+			dependencies: [
+				"05078104E0D1CC79"
+			]
+			tasks: [
+				{
+					id: "2459C50C9C0690E6"
+					type: "advancement"
+					advancement: "mekanism:advanced_qio_drive"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1DC20DE25E4CE791"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2110E9701AD435C6"
+			x: 8.0d
+			y: -5.75d
+			shape: "rsquare"
+			title: "In Place Transmitter Upgrades"
+			description: [
+				"Upgrade transmitters in world using the next tier of alloy"
+			]
+			icon: {
+				id: "mekanism:alloy_infused"
+			}
+			dependencies: [
+				"1809AB81F964F104"
+			]
+			tasks: [
+				{
+					id: "252465913678C0E2"
+					type: "advancement"
+					advancement: "mekanism:alloy_upgrading"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "104943ACA5B09DCC"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "123E2D958298279C"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "2DA12966BFE6649E"
+			x: 8.0d
+			y: -19.75d
+			shape: "rsquare"
+			title: "The Factory Must Grow!"
+			description: [
+				"Craft any kind of factory or use a Tier Installer"
+			]
+			icon: {
+				id: "mekanism:basic_smelting_factory"
+			}
+			dependencies: [
+				"18314D59CB9AD756"
+			]
+			tasks: [
+				{
+					id: "23E2ADE87C2CF3B3"
+					type: "advancement"
+					advancement: "mekanism:factory"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "17FB1F2594A01A0A"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "10157BC70D836F49"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "1E47153543356A71"
+			x: 10.0d
+			y: -3.75d
+			shape: "rsquare"
+			title: "Breathe Easy"
+			description: [
+				"Craft some Scuba Gear to refill your oxygen supply under water and filter out contaminants"
+			]
+			icon: {
+				id: "mekanism:scuba_mask"
+			}
+			dependencies: [
+				"3EC99F1522AA440C"
+			]
+			tasks: [
+				{
+					id: "3F5A4D99B1A1DE5A"
+					type: "advancement"
+					advancement: "mekanism:breathing_assistance"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "324D479B88538C80"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "18F45535DFE04732"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "1161F5CABED50106"
+			x: 22.0d
+			y: 32.25d
+			shape: "hexagon"
+			title: "Parallel Universe Detected"
+			description: [
+				"Where do all the items go"
+			]
+			icon: {
+				id: "mekanism:qio_drive_supermassive"
+			}
+			dependencies: [
+				"223AEFF83C7E9F53"
+			]
+			tasks: [
+				{
+					id: "2F118BC48835EEB5"
+					type: "advancement"
+					advancement: "mekanism:ultimate_qio_drive"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2CFD531BDA9CC9DB"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 2
+					}
+				}
+				{
+					id: "13B29FFBFF29702B"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "05078104E0D1CC79"
+			x: 16.0d
+			y: 32.25d
+			title: "Compressed Reality"
+			description: [
+				"Create a QIO Drive to store your items"
+			]
+			icon: {
+				id: "mekanism:qio_drive_base"
+			}
+			dependencies: [
+				"0A57A5615AE56D3F"
+			]
+			tasks: [
+				{
+					id: "3B3A73973297E14B"
+					type: "advancement"
+					advancement: "mekanism:basic_qio_drive"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "329789F4B250FF05"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1052331DD1004B56"
+			x: 14.0d
+			y: 30.25d
+			title: "A New Coat of Paint"
+			description: [
+				"Equip a Robit with a new coat of paint"
+			]
+			icon: {
+				id: "mekanism:robit"
+			}
+			dependencies: [
+				"21C4431C03E1A5B0"
+			]
+			tasks: [
+				{
+					id: "3E6CBFACF0CAF35F"
+					type: "advancement"
+					advancement: "mekanism:robit_aesthetics"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1931D71541A47982"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3C0AAB26CE9DC236"
+			x: 12.0d
+			y: 82.25d
+			shape: "rsquare"
+			title: "Tasty Paste"
+			description: [
+				"Completely fill a Canteen with Nutritional Paste"
+			]
+			icon: {
+				id: "mekanism:canteen"
+			}
+			dependencies: [
+				"1866CBEABF9586B2"
+			]
+			tasks: [
+				{
+					id: "1E8851B1B07B51F2"
+					type: "advancement"
+					advancement: "mekanism:full_canteen"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "06AE43F4466C117B"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "21C78D54169CF59A"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "13B853366B6DC7BD"
+			x: 10.0d
+			y: 70.25d
+			title: "It's Getting Cosy In Here"
+			description: [
+				"Craft a Restrictive Transporter to lower the priority of a path for transporting items"
+			]
+			icon: {
+				id: "mekanism:restrictive_transporter"
+			}
+			dependencies: [
+				"12658DD6FE73AE3C"
+			]
+			tasks: [
+				{
+					id: "283B653E6BC2C5BD"
+					type: "advancement"
+					advancement: "mekanism:restrictive_item_transport"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1FBE0BF30A335E1B"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2C67EFE357B054C0"
+			x: 16.0d
+			y: 6.25d
+			shape: "hexagon"
+			title: "Mooshroom Recoloring"
+			description: [
+				"Shift a Mooshroom's color gene to a different state"
+			]
+			icon: {
+				id: "minecraft:mooshroom_spawn_egg"
+			}
+			dependencies: [
+				"131AC177E40C382D"
+			]
+			tasks: [
+				{
+					id: "2373FF7B906D027A"
+					type: "advancement"
+					advancement: "mekanism:sps_experiment_mooshroom"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1A2BFF2FD126C5CD"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 2
+					}
+				}
+				{
+					id: "01140944E793CADE"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "1CAAAD45E8BB2019"
+			x: 10.0d
+			y: -7.75d
+			title: "Playing With Fire"
+			description: [
+				"Be responsible and don't burn down any forests; or do, we're not your manager"
+			]
+			icon: {
+				id: "mekanism:flamethrower"
+			}
+			dependencies: [
+				"1CA2691652112E1F"
+			]
+			tasks: [
+				{
+					id: "2EA949E36B777AB7"
+					type: "advancement"
+					advancement: "mekanism:playing_with_fire"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1B28C1059E65382F"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "01B827111C73A326"
+			x: 16.0d
+			y: 8.25d
+			shape: "hexagon"
+			title: "Attempt at Pig Intelligence"
+			description: [
+				"Try (and fail) to make a pig more intelligent"
+			]
+			icon: {
+				id: "minecraft:pig_spawn_egg"
+			}
+			dependencies: [
+				"131AC177E40C382D"
+			]
+			tasks: [
+				{
+					id: "3551CFC893D053E6"
+					type: "advancement"
+					advancement: "mekanism:sps_experiment_pig"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "367B659D01DB147C"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 2
+					}
+				}
+				{
+					id: "0D34BF58864BFBB7"
+					type: "xp"
+					xp: 400
+				}
+			]
+		}
+		{
+			id: "0525E764E4DFACDD"
+			x: 16.0d
+			y: 38.25d
+			title: "Where Did It Go?"
+			description: [
+				"Automate the addition of items to your QIO"
+			]
+			icon: {
+				id: "mekanism:qio_importer"
+			}
+			dependencies: [
+				"0A57A5615AE56D3F"
+			]
+			tasks: [
+				{
+					id: "327F1B2B95BD12D9"
+					type: "advancement"
+					advancement: "mekanism:qio_importer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3A71B903608DC24B"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "337C97C13DC26E33"
+			x: 8.0d
+			y: -13.75d
+			title: "Yeah I'm Freeeeee Fallin'"
+			description: [
+				"Protect yourself from falling with a pair of Free Runners"
+			]
+			icon: {
+				id: "mekanism:free_runners"
+			}
+			dependencies: [
+				"18314D59CB9AD756"
+			]
+			tasks: [
+				{
+					id: "1730CD2B63D8FCFB"
+					type: "advancement"
+					advancement: "mekanism:running_free"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "375D4F91C93574AE"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1CA2691652112E1F"
+			x: 8.0d
+			y: -8.75d
+			title: "He's Really Advanced For His Age"
+			description: [
+				"Craft an Advanced Control Circuit"
+			]
+			icon: {
+				id: "mekanism:advanced_control_circuit"
+			}
+			dependencies: [
+				"1809AB81F964F104"
+			]
+			tasks: [
+				{
+					id: "35F4355EC1DBB130"
+					type: "advancement"
+					advancement: "mekanism:advanced_control_circuit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1EAF21C381DC414F"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "066D49647A12D2EE"
+			x: 10.0d
+			y: 88.25d
+			title: "Just Vibing"
+			description: [
+				"Craft a Seismic Vibrator and Seismic Reader, and then view the world beneath you"
+			]
+			icon: {
+				id: "mekanism:seismic_vibrator"
+			}
+			dependencies: [
+				"10C39D56BA35C6A1"
+			]
+			tasks: [
+				{
+					id: "2E420F6DC148DE45"
+					type: "advancement"
+					advancement: "mekanism:seismic_vibrations"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "207319659E62D9AD"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "203363EFE18EAD2E"
+			x: 12.0d
+			y: 14.25d
+			title: "Unfashionable, But Smart"
+			description: [
+				"Protect yourself from radiation with a Hazmat Suit"
+			]
+			icon: {
+				id: "mekanism:hazmat_gown"
+			}
+			dependencies: [
+				"2AF8E1D160BAF68E"
+			]
+			tasks: [
+				{
+					id: "3F0A3BEF73B66C0A"
+					type: "advancement"
+					advancement: "mekanism:radiation_prevention"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2192238913AD8DDD"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "13CD8FD9EA454819"
+			x: 10.0d
+			y: 34.75d
+			shape: "rsquare"
+			title: "Top Tier Alloy"
+			description: [
+				"Create one of the strongest alloys in existence"
+			]
+			icon: {
+				id: "mekanism:alloy_atomic"
+			}
+			dependencies: [
+				"35FE6F647D6C7393"
+			]
+			tasks: [
+				{
+					id: "29194B4291DE6958"
+					type: "advancement"
+					advancement: "mekanism:atomic_alloy"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "20F517856992FCAB"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "2292F1823D5DF426"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "25BC3719E8D69017"
+			x: 6.0d
+			y: 69.25d
+			title: "Industrial Revolution"
+			description: [
+				"Infuse Iron with Carbon and repeat"
+			]
+			icon: {
+				id: "mekanism:ingot_steel"
+			}
+			dependencies: [
+				"16F461A07D853B24"
+			]
+			tasks: [
+				{
+					id: "3EDE2D5A6FFDE31B"
+					type: "advancement"
+					advancement: "mekanism:steel_ingot"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0D7E4D84531449DC"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2061296D8E991415"
+			x: 10.0d
+			y: -9.75d
+			title: "Lets Paint!"
+			description: [
+				"Craft a Painting Machine to change the color of items"
+			]
+			icon: {
+				id: "mekanism:painting_machine"
+			}
+			dependencies: [
+				"1CA2691652112E1F"
+			]
+			tasks: [
+				{
+					id: "254CF1CED43062A0"
+					type: "advancement"
+					advancement: "mekanism:painting_machine"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1C17FDFCB3C7CBA9"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "00174108B77FE39C"
+			x: 12.0d
+			y: 84.25d
+			title: "Now in Reverse"
+			description: [
+				"Craft a Fluidic Plenisher to place the fluids back!"
+			]
+			icon: {
+				id: "mekanism:fluidic_plenisher"
+			}
+			dependencies: [
+				"364D9D01563873A8"
+			]
+			tasks: [
+				{
+					id: "0734A903B09F2E35"
+					type: "advancement"
+					advancement: "mekanism:plenisher"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0FD3A9C147E8964D"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "384A13FDE569C803"
+			x: 8.0d
+			y: -21.75d
+			title: "Ctrl+C, Ctrl+V"
+			description: [
+				"Use a configuration card to copy the configuration of one machine to another"
+			]
+			icon: {
+				id: "mekanism:configuration_card"
+			}
+			dependencies: [
+				"18314D59CB9AD756"
+			]
+			tasks: [
+				{
+					id: "35BB7FF084C8162E"
+					type: "advancement"
+					advancement: "mekanism:configuration_copying"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3F03ADE1B94A48C5"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2E5EFB0BEA0E66B0"
+			x: 12.0d
+			y: 50.25d
+			title: "Does Not Use Neutrinos"
+			description: [
+				"Craft a Solar Neutron Activator"
+			]
+			icon: {
+				id: "mekanism:solar_neutron_activator"
+			}
+			dependencies: [
+				"185A418BAA8ADE22"
+			]
+			tasks: [
+				{
+					id: "21167FD6BAA9356E"
+					type: "advancement"
+					advancement: "mekanism:sna"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1FD7AD9DA72EDEB4"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "398CAB4F171ACC99"
+			x: 14.0d
+			y: 0.25d
+			title: "That Wasn't Smart"
+			description: [
+				"Use a Dosimeter to see how badly you irradiated yourself"
+			]
+			icon: {
+				id: "mekanism:dosimeter"
+			}
+			dependencies: [
+				"108E55A2F7E0A1C4"
+			]
+			tasks: [
+				{
+					id: "062E3B02EAFEF4B1"
+					type: "advancement"
+					advancement: "mekanism:personal_radiation"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "149E312F6F4956EF"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "355BBFF913FFD577"
+			x: 10.0d
+			y: 66.25d
+			title: "Green Light, Red Light"
+			description: [
+				"Precise side control"
+			]
+			icon: {
+				id: "mekanism:diversion_transporter"
+			}
+			dependencies: [
+				"12658DD6FE73AE3C"
+			]
+			tasks: [
+				{
+					id: "2BB75925676BA378"
+					type: "advancement"
+					advancement: "mekanism:diversion_item_transport"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3113C9E9BC82BE1D"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "108E55A2F7E0A1C4"
+			x: 12.0d
+			y: 0.25d
+			title: "Oops, Did I Do That?"
+			description: [
+				"Use a Geiger Counter to see how badly your experiments irradiated the environment"
+			]
+			icon: {
+				id: "mekanism:geiger_counter"
+			}
+			dependencies: [
+				"2AF8E1D160BAF68E"
+			]
+			tasks: [
+				{
+					id: "20AF355221A084E7"
+					type: "advancement"
+					advancement: "mekanism:environmental_radiation"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2E9A93C32FC488E0"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1B6951C4C2F25BA2"
+			x: 16.0d
+			y: 40.25d
+			title: "Now You're Thinking With Redstone"
+			description: [
+				"Craft a QIO Redstone Adapter"
+			]
+			icon: {
+				id: "mekanism:qio_redstone_adapter"
+			}
+			dependencies: [
+				"0A57A5615AE56D3F"
+			]
+			tasks: [
+				{
+					id: "21AE03D9E414372F"
+					type: "advancement"
+					advancement: "mekanism:qio_redstone_adapter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "29AB47459CEAAA7B"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2AF8E1D160BAF68E"
+			x: 10.0d
+			y: 7.25d
+			title: "Waste Removal"
+			description: [
+				"Safe storage for your radioactive chemicals and disposal of Nuclear Waste"
+			]
+			icon: {
+				id: "mekanism:radioactive_waste_barrel"
+			}
+			dependencies: [
+				"3EC99F1522AA440C"
+			]
+			tasks: [
+				{
+					id: "2847652857C5B2D9"
+					type: "advancement"
+					advancement: "mekanism:waste_removal"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2C5A414C0F6E7744"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1E1DEDBED92406FB"
+			x: 14.0d
+			y: 42.25d
+			title: "Quantum Entanglement"
+			description: [
+				"Instant resource transportation"
+			]
+			icon: {
+				id: "mekanism:quantum_entangloporter"
+			}
+			dependencies: [
+				"0C476576E4662633"
+			]
+			tasks: [
+				{
+					id: "0542F50D4C0B8093"
+					type: "advancement"
+					advancement: "mekanism:quantum_entangloporter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "038135BF2B66097F"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0C476576E4662633"
+			x: 12.0d
+			y: 40.25d
+			title: "Thinking With Portals"
+			description: [
+				"Construct the core of all teleportation technology"
+			]
+			icon: {
+				id: "mekanism:teleportation_core"
+			}
+			dependencies: [
+				"13CD8FD9EA454819"
+			]
+			tasks: [
+				{
+					id: "115CC7F08FEFF751"
+					type: "advancement"
+					advancement: "mekanism:teleportation_core"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1FB29FBDD22AF06E"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "16158DF49AC84E5C"
+			x: 8.0d
+			y: 20.25d
+			title: "Reading the Network"
+			description: [
+				"View the contents of a transmitter network"
+			]
+			icon: {
+				id: "mekanism:network_reader"
+			}
+			dependencies: [
+				"1809AB81F964F104"
+			]
+			tasks: [
+				{
+					id: "24BEA5F0BF7FC51E"
+					type: "advancement"
+					advancement: "mekanism:network_reader"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0FEAD975C6C4E90B"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3EC99F1522AA440C"
+			x: 8.0d
+			y: 1.75d
+			title: "Inhalation Not Recommended"
+			description: [
+				"Craft a place to store (almost) all your chemicals"
+			]
+			icon: {
+				id: "mekanism:basic_chemical_tank"
+			}
+			dependencies: [
+				"1809AB81F964F104"
+			]
+			tasks: [
+				{
+					id: "10B2A5AF7A2E833E"
+					type: "advancement"
+					advancement: "mekanism:chemical_tank"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "326473B5B89F9880"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "33C6A329F059CA76"
+			x: 8.0d
+			y: 60.25d
+			title: "Electron Super Highway"
+			description: [
+				"Craft a Universal Cable"
+			]
+			icon: {
+				id: "mekanism:basic_universal_cable"
+			}
+			dependencies: [
+				"25BC3719E8D69017"
+			]
+			tasks: [
+				{
+					id: "080F49F8BE4F5921"
+					type: "advancement"
+					advancement: "mekanism:energy_transport"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0086378BAB613CE5"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1C1D973BE66E4754"
+			x: 10.0d
+			y: 78.25d
+			title: "Getting More From Less"
+			description: [
+				"Make an Enrichment Chamber to increase material efficiency"
+			]
+			icon: {
+				id: "mekanism:enrichment_chamber"
+			}
+			dependencies: [
+				"10C39D56BA35C6A1"
+			]
+			tasks: [
+				{
+					id: "30F45F2EC4773DE3"
+					type: "advancement"
+					advancement: "mekanism:enricher"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "152647EB88DC02A0"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "34D01942E972E101"
+			x: 2.0d
+			y: 0.0d
+			title: "First Steps"
+			description: [
+				"Acquire some natural Mekanism resources"
+			]
+			icon: {
+				id: "mekanism:ingot_osmium"
+			}
+			dependencies: [
+				"33A9BDDF90F7BEDA"
+			]
+			tasks: [
+				{
+					id: "32339D973B548283"
+					type: "advancement"
+					advancement: "mekanism:materials"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "37A069A5FD08AC5E"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "20EF3D0F4BF0998D"
+			x: 12.0d
+			y: 56.25d
+			title: "Get Outta My Spectrum!"
+			description: [
+				"Block a Laser with a shield"
+			]
+			icon: {
+				id: "minecraft:shield"
+			}
+			dependencies: [
+				"2D15D9FF519904B0"
+			]
+			tasks: [
+				{
+					id: "1DE98F8DC0E385A2"
+					type: "advancement"
+					advancement: "mekanism:stopping_lasers"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3124BD8A1AE41C39"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1809AB81F964F104"
+			x: 6.0d
+			y: 17.875d
+			title: "The Alloy That Started it All"
+			description: [
+				"Infuse Copper with Redstone"
+			]
+			icon: {
+				id: "mekanism:alloy_infused"
+			}
+			dependencies: [
+				"16F461A07D853B24"
+			]
+			tasks: [
+				{
+					id: "223937211786008B"
+					type: "advancement"
+					advancement: "mekanism:infused_alloy"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2A6869BCE1F89AC8"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "223AEFF83C7E9F53"
+			x: 20.0d
+			y: 32.25d
+			title: "It's All Relative"
+			description: [
+				"Use relativity to 'further' increase the bandwidth"
+			]
+			icon: {
+				id: "mekanism:qio_drive_time_dilating"
+			}
+			dependencies: [
+				"0F4BFF05E2971A90"
+			]
+			tasks: [
+				{
+					id: "3B832F1D7488E936"
+					type: "advancement"
+					advancement: "mekanism:elite_qio_drive"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "06F733FAE111F97A"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1DFA9B703E3132AE"
+			x: 14.0d
+			y: 78.25d
+			shape: "rsquare"
+			title: "Injecting... 1, 2, 3, 4"
+			description: [
+				"Inject Chemicals, get more resources"
+			]
+			icon: {
+				id: "mekanism:chemical_injection_chamber"
+			}
+			dependencies: [
+				"02FDEB7445323EA0"
+			]
+			tasks: [
+				{
+					id: "2F032B04D7E2F3F9"
+					type: "advancement"
+					advancement: "mekanism:injection_chamber"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3AFF33F72F2AB411"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "0E2551DEFD20D0F6"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "26AAA1BE7A346CDC"
+			x: 8.0d
+			y: -15.75d
+			title: "Mine, Mine! All Mine"
+			description: [
+				"Create a personal storage item to securely store items"
+			]
+			icon: {
+				id: "mekanism:personal_chest"
+			}
+			dependencies: [
+				"18314D59CB9AD756"
+			]
+			tasks: [
+				{
+					id: "3EC35FC0BB51F2DB"
+					type: "advancement"
+					advancement: "mekanism:personal_storage"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "045A0D503E8B063F"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "25314BD3DC0D8939"
+			x: 16.0d
+			y: 0.25d
+			title: "Does This Taste Like Metal to You?"
+			description: [
+				"Take damage from radiation poisoning"
+			]
+			icon: {
+				id: "mekanism:radioactive_waste_barrel"
+			}
+			dependencies: [
+				"398CAB4F171ACC99"
+			]
+			tasks: [
+				{
+					id: "0735A76A7D604A52"
+					type: "advancement"
+					advancement: "mekanism:radiation_poisoning"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1EA98F04AE7A39C6"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "399F5946C2C90063"
+			x: 12.0d
+			y: 6.25d
+			title: "Plutonium, Not Polonium"
+			description: [
+				"Refine your Nuclear Waste into Plutonium"
+			]
+			icon: {
+				id: "mekanism:pellet_plutonium"
+			}
+			dependencies: [
+				"2AF8E1D160BAF68E"
+			]
+			tasks: [
+				{
+					id: "105213E973D226D3"
+					type: "advancement"
+					advancement: "mekanism:plutonium"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "19B8AB568863EFDA"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2B4A39DF4A0592D7"
+			x: 12.0d
+			y: 46.25d
+			shape: "rsquare"
+			title: "Where's my Supercomputer?"
+			description: [
+				"Can this thing run Minecraft yet?"
+			]
+			icon: {
+				id: "mekanism:ultimate_control_circuit"
+			}
+			dependencies: [
+				"13CD8FD9EA454819"
+			]
+			tasks: [
+				{
+					id: "2F1F9DAAC34CC100"
+					type: "advancement"
+					advancement: "mekanism:ultimate_control_circuit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0725AB347C71018B"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "007CB5573E0E4B33"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "2184097955D919E8"
+			x: 16.0d
+			y: 26.25d
+			title: "Time to Learn"
+			description: [
+				"Craft a Dictionary to learn the generic 'tags' of the world around you"
+			]
+			icon: {
+				id: "mekanism:dictionary"
+			}
+			dependencies: [
+				"3314F9EA348962D7"
+			]
+			tasks: [
+				{
+					id: "031A7D89B8C475CC"
+					type: "advancement"
+					advancement: "mekanism:dictionary"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3C138D1EF78E8F47"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "33A9BDDF90F7BEDA"
+			x: 0.0d
+			y: 0.0d
+			shape: "rsquare"
+			title: "Mekanism"
+			description: [
+				"Welcome to Mekanism!"
+			]
+			icon: {
+				id: "mekanism:atomic_disassembler"
+			}
+			tasks: [
+				{
+					id: "37402532CEAD3248"
+					type: "advancement"
+					advancement: "mekanism:root"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "33B109505041D470"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "372C2DC7FB27CC2F"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "10FB01BD59E26EBA"
+			x: 8.0d
+			y: 16.25d
+			title: "Configure Everything"
+			description: [
+				"Craft a configurator to change the settings of blocks"
+			]
+			icon: {
+				id: "mekanism:configurator"
+			}
+			dependencies: [
+				"1809AB81F964F104"
+			]
+			tasks: [
+				{
+					id: "34AE91D2157E8F49"
+					type: "advancement"
+					advancement: "mekanism:configurator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "16E2C1D26F75CED9"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3C0AADAC543FAEF2"
+			x: 18.0d
+			y: 0.25d
+			title: "Not Great, Not Terrible"
+			description: [
+				"Die by radiation poisoning"
+			]
+			icon: {
+				id: "minecraft:player_head"
+			}
+			dependencies: [
+				"25314BD3DC0D8939"
+			]
+			tasks: [
+				{
+					id: "1983E96A8626DB33"
+					type: "advancement"
+					advancement: "mekanism:radiation_poisoning_death"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "12BD33ABAE3A3C70"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "38312F360AAB172E"
+			x: 16.0d
+			y: 36.25d
+			title: "It Comes From Where?!"
+			description: [
+				"Automate the removal of items from your QIO"
+			]
+			icon: {
+				id: "mekanism:qio_exporter"
+			}
+			dependencies: [
+				"0A57A5615AE56D3F"
+			]
+			tasks: [
+				{
+					id: "1BF1450A43A1E4CE"
+					type: "advancement"
+					advancement: "mekanism:qio_exporter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2293CBE1A471778B"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "268D1BAC2DDEA4EF"
+			x: 12.0d
+			y: 12.25d
+			title: "Polonium, Not Plutonium"
+			description: [
+				"Refine your Nuclear Waste into Polonium"
+			]
+			icon: {
+				id: "mekanism:pellet_polonium"
+			}
+			dependencies: [
+				"2AF8E1D160BAF68E"
+			]
+			tasks: [
+				{
+					id: "3E271DD55DF6A9AA"
+					type: "advancement"
+					advancement: "mekanism:polonium"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "13CAA78870C864D6"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "185A418BAA8ADE22"
+			x: 10.0d
+			y: 49.25d
+			title: "Make it Precise"
+			description: [
+				"Create a circuit with even more pathways"
+			]
+			icon: {
+				id: "mekanism:elite_control_circuit"
+			}
+			dependencies: [
+				"35FE6F647D6C7393"
+			]
+			tasks: [
+				{
+					id: "089DCBC82E884F17"
+					type: "advancement"
+					advancement: "mekanism:elite_control_circuit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "22607731CBD5E17E"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "32B6510D689B02A4"
+			x: 10.0d
+			y: 72.25d
+			title: "A Smart Crafting Table"
+			description: [
+				"Craft a machine to do the crafting for you"
+			]
+			icon: {
+				id: "mekanism:formulaic_assemblicator"
+			}
+			dependencies: [
+				"10C39D56BA35C6A1"
+			]
+			tasks: [
+				{
+					id: "2EDCE7EC5170C59A"
+					type: "advancement"
+					advancement: "mekanism:automated_crafting"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "26E0ADEADA5F6767"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3932FB985418C10A"
+			x: 8.0d
+			y: 18.25d
+			title: "Bigger Buckets"
+			description: [
+				"Make a Fluid Tank to store your fluids"
+			]
+			icon: {
+				id: "mekanism:basic_fluid_tank"
+			}
+			dependencies: [
+				"1809AB81F964F104"
+			]
+			tasks: [
+				{
+					id: "0850DFA26C4491D7"
+					type: "advancement"
+					advancement: "mekanism:fluid_tank"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "358C69D6E6575854"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "13B95731C987BF8B"
+			x: 14.0d
+			y: 24.25d
+			title: "Get Your Tweak On"
+			description: [
+				"Craft a Modification Station to upgrade your MekaSuit and Meka-Tool"
+			]
+			icon: {
+				id: "mekanism:modification_station"
+			}
+			dependencies: [
+				"343EE7A5E79DBEC8"
+			]
+			tasks: [
+				{
+					id: "2A8E2304A545C19E"
+					type: "advancement"
+					advancement: "mekanism:modification_station"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3FC3F97267EDA091"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "1EA70B6324BCACD7"
+			x: 0.0d
+			y: 91.25d
+			title: "Your First Generator"
+			description: [
+				"Craft a Heat Generator to start making power"
+			]
+			icon: {
+				id: "mekanismgenerators:heat_generator"
+			}
+			tasks: [
+				{
+					id: "160437623C4AB8C6"
+					type: "advancement"
+					advancement: "mekanismgenerators:heat_generator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3D41714E51C01F6B"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0A5F2D817203DD84"
+			x: 2.0d
+			y: 90.25d
+			title: "Power of the Sun"
+			description: [
+				"Renewable daytime energy"
+			]
+			icon: {
+				id: "mekanismgenerators:solar_generator"
+			}
+			dependencies: [
+				"1EA70B6324BCACD7"
+			]
+			tasks: [
+				{
+					id: "0F1E6DF5EA1C6546"
+					type: "advancement"
+					advancement: "mekanismgenerators:solar_generator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "34FBF3CE485792BB"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "209A899EB5F425F9"
+			x: 4.0d
+			y: 92.25d
+			shape: "rsquare"
+			title: "Burn the Gas"
+			description: [
+				"Craft a Gas-Burning Generator to burn Ethene"
+			]
+			icon: {
+				id: "mekanismgenerators:gas_burning_generator"
+			}
+			dependencies: [
+				"3C624737748ED371"
+			]
+			tasks: [
+				{
+					id: "15947D41BE08B356"
+					type: "advancement"
+					advancement: "mekanismgenerators:burn_the_gas"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1F4CEF4263FB49F6"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "0F44818B361793A9"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "3C624737748ED371"
+			x: 2.0d
+			y: 92.25d
+			title: "Spin Baby Spin"
+			description: [
+				"Hopefully there is some wind nearby"
+			]
+			icon: {
+				id: "mekanismgenerators:wind_generator"
+			}
+			dependencies: [
+				"1EA70B6324BCACD7"
+			]
+			tasks: [
+				{
+					id: "1F1285DF383EE4E7"
+					type: "advancement"
+					advancement: "mekanismgenerators:wind_generator"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0B498DE436F1C63D"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0FF495712E65C370"
+			x: 2.0d
+			y: 104.25d
+			shape: "rsquare"
+			title: "Loved By Piglins"
+			description: [
+				"Refined Glowstone Armor glows even brighter than gold!"
+			]
+			icon: {
+				id: "mekanismtools:refined_glowstone_chestplate"
+			}
+			dependencies: [
+				"3E951BC9265B463B"
+			]
+			tasks: [
+				{
+					id: "03B2BDB8A30C9577"
+					type: "advancement"
+					advancement: "mekanismtools:loved_by_piglins"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1478B1EB2EC868ED"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "2227BDB60F12CA3A"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "0DEA6D92CC973FF0"
+			x: 0.0d
+			y: 106.25d
+			title: "More Tool Types!"
+			description: [
+				"Craft any tool or weapon (except Paxels) from Mekanism Tools"
+			]
+			icon: {
+				id: "mekanismtools:osmium_pickaxe"
+			}
+			tasks: [
+				{
+					id: "32DDF9A252FB22A1"
+					type: "advancement"
+					advancement: "mekanismtools:alternate_tools"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "16BB0D53FCFBD150"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3E951BC9265B463B"
+			x: 0.0d
+			y: 103.25d
+			title: "More Armor Types!"
+			description: [
+				"Craft any piece of Armor from Mekanism Tools"
+			]
+			icon: {
+				id: "mekanismtools:osmium_chestplate"
+			}
+			tasks: [
+				{
+					id: "20F5A579CF0E2233"
+					type: "advancement"
+					advancement: "mekanismtools:alternate_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "099CE1684680D31A"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0A006BFB0CD071EF"
+			x: 0.0d
+			y: 110.25d
+			title: "Multi-Tool"
+			description: [
+				"Craft any Paxel (Pickaxe, Axe, Shovel)"
+			]
+			icon: {
+				id: "mekanismtools:diamond_paxel"
+			}
+			tasks: [
+				{
+					id: "0263A7F2F7E22D55"
+					type: "advancement"
+					advancement: "mekanismtools:paxel"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2A48656ABB20EDE8"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "17DE6F79EDFFCDD6"
+			x: 2.0d
+			y: 102.25d
+			shape: "rsquare"
+			title: "Better Than Netherite"
+			description: [
+				"Protect yourself with a piece of Refined Obsidian Armor"
+			]
+			icon: {
+				id: "mekanismtools:refined_obsidian_chestplate"
+			}
+			dependencies: [
+				"3E951BC9265B463B"
+			]
+			tasks: [
+				{
+					id: "2F76673CE676469D"
+					type: "advancement"
+					advancement: "mekanismtools:better_than_netherite"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "132A4DA65EB9885A"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "05416FB308908617"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "37917F6572C5E1FE"
+			x: 0.0d
+			y: 108.25d
+			title: "Not Enough Shielding"
+			description: [
+				"Craft any Shield added by Mekanism Tools"
+			]
+			icon: {
+				id: "mekanismtools:osmium_shield"
+			}
+			tasks: [
+				{
+					id: "15631589BA3E8EE2"
+					type: "advancement"
+					advancement: "mekanismtools:not_enough_shielding"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2675C30A78C50030"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "391123F292B83D33"
+			x: 2.0d
+			y: 108.25d
+			shape: "rsquare"
+			title: "Pop Pop"
+			description: [
+				"Pop a balloon"
+			]
+			icon: {
+				id: "mekanismadditions:red_balloon"
+			}
+			dependencies: [
+				"0083E74A42829446"
+			]
+			tasks: [
+				{
+					id: "1D612BEBF132A97D"
+					type: "advancement"
+					advancement: "mekanismadditions:pop_pop"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1F1EA592EC53EBD2"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "318AD70970DB48F8"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "3EE50D63E8ADA411"
+			x: 0.0d
+			y: 114.25d
+			shape: "rsquare"
+			title: "Not the Babies"
+			description: [
+				"Kill any baby Mekanism Additions mob"
+			]
+			icon: {
+				id: "minecraft:wither_skeleton_skull"
+			}
+			tasks: [
+				{
+					id: "03F45BE2F748CF20"
+					type: "advancement"
+					advancement: "mekanismadditions:not_the_babies"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0929117C84323A9E"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "10A7BF67E9149CD0"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "3DDAD75BC1AEC959"
+			x: 0.0d
+			y: 112.25d
+			shape: "rsquare"
+			title: "Don't Try Taking Candy From Those Babies"
+			description: [
+				"Get injured by all baby mobs from Mekanism Additions"
+			]
+			icon: {
+				id: "minecraft:creeper_head"
+			}
+			tasks: [
+				{
+					id: "3F476B3551775038"
+					type: "advancement"
+					advancement: "mekanismadditions:hurt_by_babies"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "16EF45C663D467FF"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 3
+					}
+				}
+				{
+					id: "22E4DBFACF728BFC"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "0083E74A42829446"
+			x: 0.0d
+			y: 108.25d
+			title: "Reach for the Skies"
+			description: [
+				"Craft any color Balloon"
+			]
+			icon: {
+				id: "mekanismadditions:aqua_balloon"
+			}
+			tasks: [
+				{
+					id: "0066D18404F7A910"
+					type: "advancement"
+					advancement: "mekanismadditions:balloon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2F04ED9900CA0DCE"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "142B7DF47D50B3C3"
+			x: 0.0d
+			y: 110.25d
+			title: "Glow in the Dark"
+			description: [
+				"Craft any color Glow Panel"
+			]
+			icon: {
+				id: "mekanismadditions:orange_glow_panel"
+			}
+			tasks: [
+				{
+					id: "38A95199B8971DD9"
+					type: "advancement"
+					advancement: "mekanismadditions:glow_in_the_dark"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3C5621D7BBAA7436"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+	]
+}
