@@ -614,7 +614,7 @@ hash = "0b05a8814f09fead55b1901b7efab7d3ab87227ea3fc6b5e65a6197261832710"
 
 [[files]]
 file = "config/biomeswevegone/world_generation.json5"
-hash = "e21520fdfee1d360a2a5a22ca86cd6688290333ce7734ae21faa11304a009a36"
+hash = "a60abd9b208530c1e6b152313e319204ab4198bcdb48c73497b901e4008ce87a"
 
 [[files]]
 file = "config/c2me.toml"
@@ -2479,6 +2479,11 @@ hash = "af4465a52c59ed914f3b924bedb844cee7867b2682a356592aafb7246fd33427"
 metafile = true
 
 [[files]]
+file = "mods/keybind-atlas.pw.toml"
+hash = "5f48508a9cac7b291600d3b91149911278ccea79b65f7a45aa92e5b06882f8ad"
+metafile = true
+
+[[files]]
 file = "mods/kiwi.pw.toml"
 hash = "c8467cb6639000d1be9e801702e028fd2ce9c0dce6f35e1be4c9264667c9efe6"
 metafile = true
@@ -2955,6 +2960,11 @@ metafile = true
 [[files]]
 file = "mods/woodwalkers.pw.toml"
 hash = "3aedb6e42a2edc20e2c2ba06bbc94b0dd370322e87314c085331db01b160f061"
+metafile = true
+
+[[files]]
+file = "mods/wyrmroost.pw.toml"
+hash = "ae24777a079a508972fa1fb33597e00bcb0bb02069a81dc4f9999e99fb414dcd"
 metafile = true
 
 [[files]]
