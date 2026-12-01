@@ -1049,6 +1049,10 @@ file = "config/ftbquests/quests/chapters/apothic_enchanting.snbt"
 hash = "ac13773e84ecc73095ada964de7b5f7d1d8774675f363b85ad12d1acc7bb67b8"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/applied_energistics_2.snbt"
+hash = "460e7db610c1d1df37a048f0509815fd5455e5071fd5dcad7a43e2678de36a15"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/arboretum.snbt"
 hash = "70fe3327439db88f3296453d69c19f27c3ece3da4be763690284169209e91303"
 
@@ -1063,6 +1067,10 @@ hash = "4701c3ab1c5dd33a55d597e5eb7f2c62d2820896c346f903c2cac07addcd2cea"
 [[files]]
 file = "config/ftbquests/quests/chapters/create_ore_excavation.snbt"
 hash = "b49066a9c1a3bb3c1d0d6b94d6b00844f415d059ea45102f8ce1c2b58e5499dd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/deeper_and_darker.snbt"
+hash = "5b1461a2f198890e5cf0c50be9f7f72e2bbe6bea116c148439346fefcc0e40ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dragons_and_titans.snbt"
@@ -1083,6 +1091,10 @@ hash = "55b0a0eff2073873505d1a9042bc0e0193028600dc83253550905863f2d7fdd8"
 [[files]]
 file = "config/ftbquests/quests/chapters/lets_do_vinery.snbt"
 hash = "2b02aa481b9bb419ef54bf806f4f40c217558cdc04063e7cc6ba0567891682e3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mekanism.snbt"
+hash = "8e8bc610912a538745b2caa443f7cb9b9b200e7540e8343d9a51187741ceb5e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/minecraft_comes_alive.snbt"
@@ -2643,6 +2655,11 @@ hash = "688a2fcd58d20df93c57e571b054b3c582932a795a255dc13c65b055dc1880b1"
 metafile = true
 
 [[files]]
+file = "mods/more-rpg-classes-skill-tree.pw.toml"
+hash = "81c5c76c694ca28d668bde5c49198c495e1bd2491ace250611e1b4881cccaaa1"
+metafile = true
+
+[[files]]
 file = "mods/more-rpg-library.pw.toml"
 hash = "774b1ab58b6c723fa2ccc172b3c8ce132a7d8c81b454725d5f6d1598f54bfa2e"
 metafile = true
@@ -2666,6 +2683,10 @@ metafile = true
 file = "mods/mowzies-mobs.pw.toml"
 hash = "02aa4dcb8fa24cffcd2182c66683c2a476a95abf53002373f953a49737a587e3"
 metafile = true
+
+[[files]]
+file = "mods/mrpgc_skill_tree_compat-1.0.0.jar"
+hash = "6b9ed08ddc76ed596e6a39fa5ea4dafe143d02bb5b0fabedee230c33aef230a3"
 
 [[files]]
 file = "mods/naturalist.pw.toml"
