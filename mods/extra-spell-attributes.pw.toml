@@ -1,13 +1,13 @@
 name = "Extra Spell Attributes (RPG Series Tweaks)"
-filename = "extraspellattributes-neoforge-1.5.0+1.21.1.jar"
+filename = "extraspellattributes-neoforge-2.1.0-1.21.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "bb3c9e6cf84a01453604675a7fbf2408deb34c9f"
+hash = "05a019f92927863833280c7842b137f4644a0e11"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7027011
+file-id = 9510560
 project-id = 941480
