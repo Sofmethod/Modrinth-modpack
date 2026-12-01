@@ -2024,11 +2024,6 @@ hash = "b841dbd591775e39c4c04361bf56cefabbb954dc709608f0ea812a7e4db00530"
 metafile = true
 
 [[files]]
-file = "mods/better-third-person.pw.toml"
-hash = "e1f1588b18947699ddc9b4f7c5b5406c5559155b8cb52dcd0f203c07c31cd0b8"
-metafile = true
-
-[[files]]
 file = "mods/betterf3.pw.toml"
 hash = "c9aca350959a8936b054c7164fb55d789ab1e0d38cff2af48b78f70af2bc0c6d"
 metafile = true
@@ -2271,6 +2266,11 @@ metafile = true
 [[files]]
 file = "mods/double-doors.pw.toml"
 hash = "99f1ddd42145295a0e53c87a4e14185c975e8b2174a53295a9021988f0748081"
+metafile = true
+
+[[files]]
+file = "mods/druids.pw.toml"
+hash = "3166f07901ac26f424b06999434e893a7d9f509c5522687da16cfc725eb3ce1b"
 metafile = true
 
 [[files]]
@@ -2570,7 +2570,7 @@ metafile = true
 
 [[files]]
 file = "mods/maps3d.pw.toml"
-hash = "603ec08feeb61b4615c3a6de4e54aeb0beec71aed06cf7d7884abf3cd8dc0e6e"
+hash = "340005ffecf6d275163f39fb48376ac1f91b46bec48d006fa6c959a64ee43597"
 metafile = true
 
 [[files]]
@@ -2810,6 +2810,11 @@ metafile = true
 [[files]]
 file = "mods/shield-api.pw.toml"
 hash = "08f35f067c7a764a894254a8e5c790a8de5e03f21fcff2875a14a31f16b6627a"
+metafile = true
+
+[[files]]
+file = "mods/shoulder-surfing-reloaded.pw.toml"
+hash = "4edefecf2873487aea092fe0e4b14af02b8d163f450f401488737c923292e8dc"
 metafile = true
 
 [[files]]
