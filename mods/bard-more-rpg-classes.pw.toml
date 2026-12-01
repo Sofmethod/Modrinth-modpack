@@ -1,13 +1,13 @@
 name = "Bard (RPG Series Plus)"
-filename = "bards_rpg-neoforge-1.2.2-1.21.1.jar"
+filename = "bards_rpg-neoforge-1.0.5-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/kL7Bjgmw/versions/MEzXuDMf/bards_rpg-neoforge-1.2.2-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/kL7Bjgmw/versions/p6rZ18hJ/bards_rpg-neoforge-1.0.5-1.21.1.jar"
 hash-format = "sha512"
-hash = "a56ea4d849da109b01fea573c68d6b4054b60fd3238a8d21b313a1859396e957da011a3a073111df427f02c57b2bd69c199ed4969f68c5e3050b28e199204116"
+hash = "b563cb322e6e6ff39127904940f36b2c8c4c4552e0bbe5bba62ff66ba02ec54ec07c6527a7f1f484c520cdfc2708d852ab7d58b6c187b0886ef442b6d37c6436"
 
 [update]
 [update.modrinth]
 mod-id = "kL7Bjgmw"
-version = "MEzXuDMf"
+version = "p6rZ18hJ"

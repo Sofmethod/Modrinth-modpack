@@ -1049,10 +1049,6 @@ file = "config/ftbquests/quests/chapters/apothic_enchanting.snbt"
 hash = "ac13773e84ecc73095ada964de7b5f7d1d8774675f363b85ad12d1acc7bb67b8"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/applied_energistics_2.snbt"
-hash = "460e7db610c1d1df37a048f0509815fd5455e5071fd5dcad7a43e2678de36a15"
-
-[[files]]
 file = "config/ftbquests/quests/chapters/arboretum.snbt"
 hash = "70fe3327439db88f3296453d69c19f27c3ece3da4be763690284169209e91303"
 
@@ -1067,10 +1063,6 @@ hash = "4701c3ab1c5dd33a55d597e5eb7f2c62d2820896c346f903c2cac07addcd2cea"
 [[files]]
 file = "config/ftbquests/quests/chapters/create_ore_excavation.snbt"
 hash = "b49066a9c1a3bb3c1d0d6b94d6b00844f415d059ea45102f8ce1c2b58e5499dd"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/deeper_and_darker.snbt"
-hash = "5b1461a2f198890e5cf0c50be9f7f72e2bbe6bea116c148439346fefcc0e40ce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/dragons_and_titans.snbt"
@@ -1091,10 +1083,6 @@ hash = "55b0a0eff2073873505d1a9042bc0e0193028600dc83253550905863f2d7fdd8"
 [[files]]
 file = "config/ftbquests/quests/chapters/lets_do_vinery.snbt"
 hash = "2b02aa481b9bb419ef54bf806f4f40c217558cdc04063e7cc6ba0567891682e3"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/mekanism.snbt"
-hash = "8e8bc610912a538745b2caa443f7cb9b9b200e7540e8343d9a51187741ceb5e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/minecraft_comes_alive.snbt"
@@ -1922,12 +1910,12 @@ metafile = true
 
 [[files]]
 file = "mods/archers-expansion.pw.toml"
-hash = "09ab4dda9741d5e6a19f415755a48fd5e29b7d9d579e55e2606c46cc72fd8990"
+hash = "5276a058870558aa4fbfa5ee6237ad77e63dd481945bcf1e33a0924631793d62"
 metafile = true
 
 [[files]]
 file = "mods/archers.pw.toml"
-hash = "4bff1e8a33a3add308656eb3a1af743204ce6469f0ee14c58ef3014cdb558f9e"
+hash = "59ef95f3ffc0a9f5a4d3be82d09c5f2608c83fc7a4b9dd4ef4eb0070d15d11b7"
 metafile = true
 
 [[files]]
@@ -1942,12 +1930,12 @@ metafile = true
 
 [[files]]
 file = "mods/armory-rpg-series.pw.toml"
-hash = "d67e0afb39466da26d5687f320b9cddacc962b5658a6835dfef826601260e214"
+hash = "91f6a4befb14d12f02e3ee11f25ed9842b3122858693a5096aa74278cad4ad72"
 metafile = true
 
 [[files]]
 file = "mods/arsenal-rpg-series.pw.toml"
-hash = "4dd0f3a3980d883254e550b4d98aa9f13dae45a8113e67565ff62786e0172c12"
+hash = "ec014d5f3a17c0daad38840adc7b5de98de7dacdf9826c32c4c5f6389d27e5cb"
 metafile = true
 
 [[files]]
@@ -1992,7 +1980,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "657a6084cf1182147733898726828d28583ca4362abd3bdce5b679444a66d17a"
+hash = "0bc4527d43a4f7a29a62801efe3cde624aeabf519ab0aebf26c06ae6d7fc9f0b"
 metafile = true
 
 [[files]]
@@ -2012,7 +2000,7 @@ metafile = true
 
 [[files]]
 file = "mods/bard-more-rpg-classes.pw.toml"
-hash = "2427d9363d0e66486685025074cdf075969476cf775a7c41931f234766c51fd2"
+hash = "cd5cfdacebd6cc06882b98aaa9e822e2d5454a8c55a7e0022258829dbf1ccf14"
 metafile = true
 
 [[files]]
@@ -2022,7 +2010,7 @@ metafile = true
 
 [[files]]
 file = "mods/berserker-rpg-class.pw.toml"
-hash = "c6beec313e62073f9c415fc8d1dde6fe390197e0ab7d43fe1a63f6aa45af4c2e"
+hash = "86f8afdd830950d98df912abd37586d93db3db73bc2b08dd67da2d5a202edbe7"
 metafile = true
 
 [[files]]
@@ -2128,6 +2116,11 @@ metafile = true
 [[files]]
 file = "mods/collective.pw.toml"
 hash = "34cb9102708e368a116c6b11e98728e0c4b471a6afdf7ce9602f93cb75174509"
+metafile = true
+
+[[files]]
+file = "mods/combat-roll.pw.toml"
+hash = "9bb81c87fca7a6429a10e18ad8665fb9accd758f53737f1a5543787be8308e51"
 metafile = true
 
 [[files]]
@@ -2357,7 +2350,7 @@ metafile = true
 
 [[files]]
 file = "mods/extra-spell-attributes.pw.toml"
-hash = "46a3d37075a64e8b33ba8d237ab93b02ea8981cb091dd7663ed9143a5ae29b8b"
+hash = "6f90a57459d6deb869b7bc111ff5c529c252417a8a8c34ef0fd6843f152def34"
 metafile = true
 
 [[files]]
@@ -2607,7 +2600,7 @@ metafile = true
 
 [[files]]
 file = "mods/mercenaries-and-artificers.pw.toml"
-hash = "2096944ec14ec482d894f948959f670476ee7e89d08fa8044d0d5463495862f4"
+hash = "5fcbc089b34ae1a057b892453387688bb2c2eb7680e8c2c1f737e2962aedc660"
 metafile = true
 
 [[files]]
@@ -2650,13 +2643,8 @@ hash = "688a2fcd58d20df93c57e571b054b3c582932a795a255dc13c65b055dc1880b1"
 metafile = true
 
 [[files]]
-file = "mods/more-rpg-classes-skill-tree.pw.toml"
-hash = "81c5c76c694ca28d668bde5c49198c495e1bd2491ace250611e1b4881cccaaa1"
-metafile = true
-
-[[files]]
 file = "mods/more-rpg-library.pw.toml"
-hash = "37b373e862a3646a54d68192dfc5a3893f9f2c55e001c359dea84d810532c4c5"
+hash = "774b1ab58b6c723fa2ccc172b3c8ce132a7d8c81b454725d5f6d1598f54bfa2e"
 metafile = true
 
 [[files]]
@@ -2716,7 +2704,7 @@ metafile = true
 
 [[files]]
 file = "mods/paladins-and-priests.pw.toml"
-hash = "a9c1ecdef94c1e535f7c5ea05e9b720778b8fd9bf0211d7d52a69bb4b6044ad1"
+hash = "f748c8af63f2b877081d4df46fd2b5218ed3de64dc7fe44d94c835fd5946b843"
 metafile = true
 
 [[files]]
@@ -2771,7 +2759,7 @@ metafile = true
 
 [[files]]
 file = "mods/ranged-weapon-api.pw.toml"
-hash = "0a7c847cf1bacf6b9756f348a05271c6ff57fad00d1f9d2991ea302f8453340b"
+hash = "89e50404074b0d75067f5b8fd5a8d5a0c4b6de2ef1079552f18dc08afb52d93f"
 metafile = true
 
 [[files]]
@@ -2801,7 +2789,7 @@ metafile = true
 
 [[files]]
 file = "mods/rogues-and-warriors.pw.toml"
-hash = "0ca4e4a6dc001eb5fb81d1817cb8b209e86cb8541a77f6e1de23d92a0e20f45c"
+hash = "e35cf7c4bfef1d4cf8158c4df9134b93bce4f99e00829aa3d48912b7beffc0b7"
 metafile = true
 
 [[files]]
@@ -2846,7 +2834,7 @@ metafile = true
 
 [[files]]
 file = "mods/skill-tree.pw.toml"
-hash = "854e45f44175efa93c049a36016bfe19896b52b4acd9b9c6f30f491daeb08390"
+hash = "24cb3b9895dc5026be8c92177cb0d90a843c00ea29782ce5ff63766360e3a57d"
 metafile = true
 
 [[files]]
@@ -2876,7 +2864,7 @@ metafile = true
 
 [[files]]
 file = "mods/spell-engine.pw.toml"
-hash = "7e383589313c596e8256e6e0a3f24c1751560ce86708c1fb3d45ac5860b8658a"
+hash = "31b26c60c0f1bf2fa9d8fac19689ac723f8f0bfe93779117212382f45db81605"
 metafile = true
 
 [[files]]
@@ -2971,7 +2959,7 @@ metafile = true
 
 [[files]]
 file = "mods/wizards.pw.toml"
-hash = "e6e7bdb68b3a0a824b3c6a19c7f4ec880555f912d6f354d67bbd4c8250922591"
+hash = "4fe6cc0f09a168ed71d96a30f67570ce76e0c3fa668adde71bd216cfd2b0541f"
 metafile = true
 
 [[files]]
