@@ -1992,7 +1992,7 @@ metafile = true
 
 [[files]]
 file = "mods/azurelib.pw.toml"
-hash = "0bc4527d43a4f7a29a62801efe3cde624aeabf519ab0aebf26c06ae6d7fc9f0b"
+hash = "657a6084cf1182147733898726828d28583ca4362abd3bdce5b679444a66d17a"
 metafile = true
 
 [[files]]
@@ -2771,7 +2771,7 @@ metafile = true
 
 [[files]]
 file = "mods/ranged-weapon-api.pw.toml"
-hash = "89e50404074b0d75067f5b8fd5a8d5a0c4b6de2ef1079552f18dc08afb52d93f"
+hash = "0a7c847cf1bacf6b9756f348a05271c6ff57fad00d1f9d2991ea302f8453340b"
 metafile = true
 
 [[files]]
