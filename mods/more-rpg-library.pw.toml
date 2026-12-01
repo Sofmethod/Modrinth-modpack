@@ -1,0 +1,13 @@
+name = "More RPG Library"
+filename = "more_rpg_library-neoforge-2.6.5+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Wkc3lwHo/versions/AUZS9LcX/more_rpg_library-neoforge-2.6.5%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "a448cae29bd63864f0661b37f9ae70cca8ff3bc25e94fcb92e825986ce28c4705f48aeca805227a52b453a2d835f774716d3c430c9b797fcc4ca16b4360cc06f"
+
+[update]
+[update.modrinth]
+mod-id = "Wkc3lwHo"
+version = "AUZS9LcX"

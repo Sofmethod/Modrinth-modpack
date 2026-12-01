@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "f3a7c4a015604af18cf9d0398376a0a48f2b67c37150c4006ab6d5745d0c51c6"
+hash = "edf28c11cd69f34a8597c6ca1269f3625ad7fb2553eed738d999a3111741d595"
 
 [[files]]
 file = "config/Mekanism/additions-client.toml"
@@ -413,110 +413,6 @@ file = "config/attributefix/caelus/fall_flying.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
 
 [[files]]
-file = "config/attributefix/irons_spellbooks/blood_magic_resist.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/blood_spell_power.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/cast_time_reduction.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/casting_movespeed.json"
-hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/cooldown_reduction.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/eldritch_magic_resist.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/eldritch_spell_power.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/ender_magic_resist.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/ender_spell_power.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/evocation_magic_resist.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/evocation_spell_power.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/fire_magic_resist.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/fire_spell_power.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/holy_magic_resist.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/holy_spell_power.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/ice_magic_resist.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/ice_spell_power.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/lightning_magic_resist.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/lightning_spell_power.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/mana_regen.json"
-hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/max_mana.json"
-hash = "d93c8a68daea4dc0cd38d7b9a29e28cc16536332528edff278fdceeeb5a636e2"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/nature_magic_resist.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/nature_spell_power.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/spell_power.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/spell_resist.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
-file = "config/attributefix/irons_spellbooks/summon_damage.json"
-hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
-
-[[files]]
 file = "config/attributefix/minecraft/generic.armor.json"
 hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
 
@@ -718,11 +614,11 @@ hash = "0b05a8814f09fead55b1901b7efab7d3ab87227ea3fc6b5e65a6197261832710"
 
 [[files]]
 file = "config/biomeswevegone/world_generation.json5"
-hash = "e21520fdfee1d360a2a5a22ca86cd6688290333ce7734ae21faa11304a009a36"
+hash = "a60abd9b208530c1e6b152313e319204ab4198bcdb48c73497b901e4008ce87a"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "c9bc6a620d82497cbfefdf21e2cd02e94979e20a735e7e5272762ffc94325586"
+hash = "6ecef0e71083e199bda6e0dd10ee98f469615e5188e07f02c73eb7d592336ae3"
 
 [[files]]
 file = "config/calmtheleaks-common.toml"
@@ -957,14 +853,6 @@ file = "config/cristellib/iceandfire/structure_toggle_config.json5"
 hash = "c4bad34549f305bb04e594f28281b160e5572579c71e87dbcff345af61e82c0f"
 
 [[files]]
-file = "config/cristellib/irons_spellbooks/structure_placement_config.json5"
-hash = "604e3cdba3aeb339f502dfbd678d465757cc1b7872a81c336b09dcd2ef5f2ed0"
-
-[[files]]
-file = "config/cristellib/irons_spellbooks/structure_toggle_config.json5"
-hash = "6c11a82d5a3442fdff0e5a150c329818566061126e346f6ad6ce3a93fdd7b30d"
-
-[[files]]
 file = "config/cristellib/meadow/structure_placement_config.json5"
 hash = "1fd0b97e2f1f73f6aa69a023b30ea90b4f17ecd03de4cb6e8958d219f5d23961"
 
@@ -1150,7 +1038,51 @@ hash = "122a0205ec0cbf63f1db42f24f6c5c6095f54083f2c4f985c473acd2e228988f"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "5f2247a44360d6e3774a59bd09fda6d9d17485e61cee75a6fe6348c8ce75786c"
+hash = "1a31720b61cebe41925e3e0ecf8eb5afa7d0d214d8c8f144bb21a6dca1a5d724"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/apotheosis.snbt"
+hash = "888f2ae67206c08d2d4ed3484c16047146018e89e4d8db024c1b9c0115d62df8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/apothic_enchanting.snbt"
+hash = "ac13773e84ecc73095ada964de7b5f7d1d8774675f363b85ad12d1acc7bb67b8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/arboretum.snbt"
+hash = "70fe3327439db88f3296453d69c19f27c3ece3da4be763690284169209e91303"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create.snbt"
+hash = "d8510cf9030460a85539b4660f483c6caa58776c2d36278905ded2c01dbeccb3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create_aeronautics.snbt"
+hash = "4701c3ab1c5dd33a55d597e5eb7f2c62d2820896c346f903c2cac07addcd2cea"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create_ore_excavation.snbt"
+hash = "b49066a9c1a3bb3c1d0d6b94d6b00844f415d059ea45102f8ce1c2b58e5499dd"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/dragons_and_titans.snbt"
+hash = "2e9820fce200c01a6f7ce166157db9cda93d20db3b74ce802564efa0ecb9d4be"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/farm_and_charm.snbt"
+hash = "d98dc51ab2fa407123f3a0021e2b5624de1a4695537fe3ecf45489d5d56c4774"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/farmers_delight.snbt"
+hash = "1211f262e947aabbb866c39bb80662cd1035c6f82de720ad4c6e9c3710af188f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/gear_paths.snbt"
+hash = "55b0a0eff2073873505d1a9042bc0e0193028600dc83253550905863f2d7fdd8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/lets_do_vinery.snbt"
+hash = "2b02aa481b9bb419ef54bf806f4f40c217558cdc04063e7cc6ba0567891682e3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/applied_energistics_2.snbt"
@@ -1166,7 +1098,23 @@ hash = "8e8bc610912a538745b2caa443f7cb9b9b200e7540e8343d9a51187741ceb5e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/minecraft_comes_alive.snbt"
-hash = "01df2164556d36fb9a465126b71bbc58bf02331f406b97be672a970cecdc8abb"
+hash = "01f9cacf1990db408cb5a032341e0798f37f757cfe0f1be02692bedcb9f922f5"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/steam_n_rails.snbt"
+hash = "db4b1e7ddc441a23a44813d4d6325ff6c0fcbe5bbb73fd3380fc5da1b2b6f7fb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/the_aether.snbt"
+hash = "7a7d9c8ed2f506e0e36438edb851d93c6a3075a8d1129073a06e67f1043c5eec"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/travelers_backpack.snbt"
+hash = "2a3e80167e2462547702405f041132c8b348fd255e7ebad903756287be414235"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/vanilla_farming.snbt"
+hash = "a89d3d4a4ae066b155e044e2ef35dbdf4c4d692760487fa76768c614da8592b7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/wood_types.snbt"
@@ -1178,7 +1126,7 @@ hash = "29d47ae6d733546ee2443b53597cb260bc70327d34cc7ef8491e66d3cb5500e0"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "b8b0c30cf81db50a1312d481e81fed259bf7d5da41d868155dfedb889bbccdb9"
+hash = "edef66bbb238e619b2e343773b1812e1a5b3d4a3e3de84e6259380b04ced3e57"
 
 [[files]]
 file = "config/ftbteams-server.snbt"
@@ -1235,22 +1183,6 @@ hash = "fe9bc4c19ac1b1eb866cddefd86e7b98fc573221ba66e16342d596ad42b0fa03"
 [[files]]
 file = "config/ironfurnaces-common.toml"
 hash = "bfb348e145fd39f5b53f94d034a6baf4bed2added70097f5ce507324adee6c3e"
-
-[[files]]
-file = "config/irons_spellbooks-client.toml"
-hash = "3fa2598d7de323567c85ebf73380be870d051381615daecc386d6366b4d7b9d4"
-
-[[files]]
-file = "config/irons_spellbooks-server.toml"
-hash = "b8af7b5dc8e58774cd832abed3657f4c50d8c12cda3f00a7b72b88bb5edbba67"
-
-[[files]]
-file = "config/irons_spellbooks_spell_config/global_config.json"
-hash = "7a8fd5e37e183cccd59a72a4af0b9e1fe1b4d930cd034b2f11da7307a8741580"
-
-[[files]]
-file = "config/irons_spellbooks_spell_config/irons_spellbooks/example.txt"
-hash = "ef3c9040b615d325eadeae5e8edb145b4a13ba483959993b9877e7697e2b4699"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -1894,6 +1826,11 @@ hash = "82becc6910845ae1a68884e6f7a3dcdc861d79a087ae81b1d7e120e82884372d"
 metafile = true
 
 [[files]]
+file = "mods/accessories-compat-layer.pw.toml"
+hash = "c255cf4cd29718e3ab0a4c18df8bb7b626e0092c5aad7b4e67f34fc1ad4492f8"
+metafile = true
+
+[[files]]
 file = "mods/accessories.pw.toml"
 hash = "19cbfb37dc29169b50599dfa328fe12a0ec9caaec8ac02627b5846f3bd9d1425"
 metafile = true
@@ -1901,11 +1838,6 @@ metafile = true
 [[files]]
 file = "mods/accessorify.pw.toml"
 hash = "69377da3eb02f91ca12ded74b9b7c10dee102635cf8b093fd30af992a208be0a"
-metafile = true
-
-[[files]]
-file = "mods/aces-spell-utils.pw.toml"
-hash = "0fa8a6109ec993b9dd07c2ebdc6e98a9464a07248105c185261b1001699003ce"
 metafile = true
 
 [[files]]
@@ -1989,8 +1921,33 @@ hash = "6b26155807b2f3825db22e5be51a9ab330c8a70500a702740726053cb4678349"
 metafile = true
 
 [[files]]
+file = "mods/archers-expansion.pw.toml"
+hash = "5276a058870558aa4fbfa5ee6237ad77e63dd481945bcf1e33a0924631793d62"
+metafile = true
+
+[[files]]
+file = "mods/archers.pw.toml"
+hash = "59ef95f3ffc0a9f5a4d3be82d09c5f2608c83fc7a4b9dd4ef4eb0070d15d11b7"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "ea336d25c3e21ef168aec20e1ea470c96949ad29632646ee8e8ab0d74b4bbfc9"
+metafile = true
+
+[[files]]
+file = "mods/armor-model-api.pw.toml"
+hash = "dc7bc27468879b22da06641b444e1cd9e9fedc7fd6d8942f14f29756d7c4e59a"
+metafile = true
+
+[[files]]
+file = "mods/armory-rpg-series.pw.toml"
+hash = "91f6a4befb14d12f02e3ee11f25ed9842b3122858693a5096aa74278cad4ad72"
+metafile = true
+
+[[files]]
+file = "mods/arsenal-rpg-series.pw.toml"
+hash = "ec014d5f3a17c0daad38840adc7b5de98de7dacdf9826c32c4c5f6389d27e5cb"
 metafile = true
 
 [[files]]
@@ -2019,8 +1976,18 @@ hash = "f0edb6932d0c3f97338cf660763ff43bc5febdf0eb5edeca3a1927c20f14e296"
 metafile = true
 
 [[files]]
+file = "mods/attributes.pw.toml"
+hash = "11ab8a365c5bed4941664f25b31f51ee4db08885c49a0fce64cba5aa5555e2cc"
+metafile = true
+
+[[files]]
 file = "mods/attributification.pw.toml"
 hash = "7813a1f53221b3210d52db22b8a16b397c3a073dbc60cd9acba584f4e7c6bceb"
+metafile = true
+
+[[files]]
+file = "mods/azurelib-armor.pw.toml"
+hash = "86cd6395d41e52dccd3a428f5c1ee72b000ff202a818a9b34e55d2f9d8d66419"
 metafile = true
 
 [[files]]
@@ -2044,8 +2011,18 @@ hash = "392901b7f79963442553456af846d06f48b4057a054a928adb8a76eea13c6383"
 metafile = true
 
 [[files]]
+file = "mods/bard-more-rpg-classes.pw.toml"
+hash = "cd5cfdacebd6cc06882b98aaa9e822e2d5454a8c55a7e0022258829dbf1ccf14"
+metafile = true
+
+[[files]]
 file = "mods/bellsandwhistles.pw.toml"
 hash = "e1f4a53e3e52b534add5dd018597fefd345d9bd6350b9c46ef0ec281fc62af8e"
+metafile = true
+
+[[files]]
+file = "mods/berserker-rpg-class.pw.toml"
+hash = "86f8afdd830950d98df912abd37586d93db3db73bc2b08dd67da2d5a202edbe7"
 metafile = true
 
 [[files]]
@@ -2094,6 +2071,11 @@ hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
 metafile = true
 
 [[files]]
+file = "mods/bundle-api.pw.toml"
+hash = "a7e46ae0871bb75452fcd2044a7a320beb08b2a691518111c9e4906a9c6fde39"
+metafile = true
+
+[[files]]
 file = "mods/c2me-neoforge.pw.toml"
 hash = "17cf45aaab6d4964d4d851cfcbe4b5e6db539a2329216392bec4aea1c90b83a7"
 metafile = true
@@ -2131,11 +2113,6 @@ metafile = true
 [[files]]
 file = "mods/chipped.pw.toml"
 hash = "24c6c3fe917ffbcef04e788dec3e003d0ed03433bc00f9cf4f23fe9b85636aa7"
-metafile = true
-
-[[files]]
-file = "mods/chunky.pw.toml"
-hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
 metafile = true
 
 [[files]]
@@ -2274,6 +2251,11 @@ hash = "a279bece467eb371308e24e363e1297c288a4099c37e3d3cb5ade3f1c82ab9fe"
 metafile = true
 
 [[files]]
+file = "mods/critical-strike.pw.toml"
+hash = "8f7ec1d22f09c9a78d88a13763e4e780f6111e45685f8147e7afd6e49aea4a5c"
+metafile = true
+
+[[files]]
 file = "mods/curios.pw.toml"
 hash = "36debf7653e95a855b4fedacc19027cf2e01960fc0b6d55ef2ffbffbcb455690"
 metafile = true
@@ -2290,7 +2272,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "d5b9c23df79ef871a70032567db2512904251347bdf13da80fbb8b00a846a79a"
+hash = "0c20fea3407ed0db85b4b171f1820a24987f2659946fadd30bae044205041b09"
 metafile = true
 
 [[files]]
@@ -2374,6 +2356,11 @@ hash = "0670ca65c7208aa8211883fae30c935f53cad38196aac46723b10e7bbc695113"
 metafile = true
 
 [[files]]
+file = "mods/extra-spell-attributes.pw.toml"
+hash = "6f90a57459d6deb869b7bc111ff5c529c252417a8a8c34ef0fd6843f152def34"
+metafile = true
+
+[[files]]
 file = "mods/falling-leaves-forge.pw.toml"
 hash = "107e17092cb624d106bddc63f2165f5e0461ca910e365a864bbae4c4f0de539d"
 metafile = true
@@ -2414,6 +2401,11 @@ hash = "932c65fb598293dba5dc60a76fc64c2579db427018b10dd4757dd421d9abcaf0"
 metafile = true
 
 [[files]]
+file = "mods/gazebos.pw.toml"
+hash = "443188ff5efd47f1c0b5042092648d7882250388f9c71296d6daf46bf8c9daf5"
+metafile = true
+
+[[files]]
 file = "mods/geckolib.pw.toml"
 hash = "68e15ffc71a84261e0dbbb317329788c21a7b9eb8060687dc8a51008cc3029fe"
 metafile = true
@@ -2431,11 +2423,6 @@ metafile = true
 [[files]]
 file = "mods/ice-and-fire-dragons-x-better-combat.pw.toml"
 hash = "bd9b481946f4fa0ab5b258fc25ab9b154a83856c913584e2ea5ccba3632c16f5"
-metafile = true
-
-[[files]]
-file = "mods/ice-and-fire-spellbooks.pw.toml"
-hash = "fb9ab7579a68b1de67ec618e653cc4e37763fdc49db42df934e3b024deb71af7"
 metafile = true
 
 [[files]]
@@ -2464,21 +2451,6 @@ hash = "cd73757a8c093f490d5c7673ad17f4404622a485234b79dc43efa0e67788d66e"
 metafile = true
 
 [[files]]
-file = "mods/irons-lib.pw.toml"
-hash = "5fd6319cbba6abaca989daaca456c052b49f388f7789eb1657fbaf736b4009cb"
-metafile = true
-
-[[files]]
-file = "mods/irons-spellbooks-arcane-essence-blocks.pw.toml"
-hash = "e87d519950f0d9362c919a9afb92688769b321a21b578c01a6d94645dd947cf1"
-metafile = true
-
-[[files]]
-file = "mods/irons-spells-n-spellbooks.pw.toml"
-hash = "46fd3a8062699383239729b7f4937fdd83177581492d3b12c8ad74dd52bfe05a"
-metafile = true
-
-[[files]]
 file = "mods/jade-addons-forge.pw.toml"
 hash = "8cd8400cb4e2c5ba60c8a359a7b6ff501078d2056eab0aba7f6b0ac77b7a0694"
 metafile = true
@@ -2494,6 +2466,11 @@ hash = "5367193d3f87b7bc5a81bcd64a5b96a843e76d4df7a83c8bb7e1911aa82dd52e"
 metafile = true
 
 [[files]]
+file = "mods/jewelry.pw.toml"
+hash = "720e12b39f4689c6d05fd6bf4661b8e54f7b80f6316bf9db5f3c54f8faf58484"
+metafile = true
+
+[[files]]
 file = "mods/jupiter.pw.toml"
 hash = "3f44721c554a06b9e922c6102bed6402fed57d6d340de0299ee4237544724c48"
 metafile = true
@@ -2506,6 +2483,16 @@ metafile = true
 [[files]]
 file = "mods/just-enough-resources-jer.pw.toml"
 hash = "7905c08f37d8ebde50a5330a7dd10029de6259b0cb8adbde1170d93ea20218a7"
+metafile = true
+
+[[files]]
+file = "mods/just-hammers.pw.toml"
+hash = "af4465a52c59ed914f3b924bedb844cee7867b2682a356592aafb7246fd33427"
+metafile = true
+
+[[files]]
+file = "mods/keybind-atlas.pw.toml"
+hash = "5f48508a9cac7b291600d3b91149911278ccea79b65f7a45aa92e5b06882f8ad"
 metafile = true
 
 [[files]]
@@ -2619,6 +2606,11 @@ hash = "42061fd570a0b7a8063c0860056c6391593190caa0f12d3b49105e52a56817fe"
 metafile = true
 
 [[files]]
+file = "mods/mercenaries-and-artificers.pw.toml"
+hash = "5fcbc089b34ae1a057b892453387688bb2c2eb7680e8c2c1f737e2962aedc660"
+metafile = true
+
+[[files]]
 file = "mods/merequester.pw.toml"
 hash = "971daeffde0d98b6b1ae9d5808c6cadc3bda9ac29acb3f86b57e6a324f86d8cb"
 metafile = true
@@ -2655,6 +2647,16 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "688a2fcd58d20df93c57e571b054b3c582932a795a255dc13c65b055dc1880b1"
+metafile = true
+
+[[files]]
+file = "mods/more-rpg-library.pw.toml"
+hash = "774b1ab58b6c723fa2ccc172b3c8ce132a7d8c81b454725d5f6d1598f54bfa2e"
+metafile = true
+
+[[files]]
+file = "mods/more-spell-attributes-more-magic-series.pw.toml"
+hash = "ce949214d84f5e27bb70178b29fa36de4781a746e7a198bb9eaaa9687ccf7284"
 metafile = true
 
 [[files]]
@@ -2708,6 +2710,11 @@ hash = "46831c04077a06df823bcd0f254833a90a9a9ccc78f5069f4b4c27fa301ac0cf"
 metafile = true
 
 [[files]]
+file = "mods/paladins-and-priests.pw.toml"
+hash = "f748c8af63f2b877081d4df46fd2b5218ed3de64dc7fe44d94c835fd5946b843"
+metafile = true
+
+[[files]]
 file = "mods/particle-core.pw.toml"
 hash = "7333c29c224d843384e26b2c7d9af1d31dada870d776fb1ad8f3d8c3040b313d"
 metafile = true
@@ -2758,6 +2765,11 @@ hash = "10d7f603799aa8e4185b440595640e35996bc8d9c1cdcc4a645ca394c8fa5d29"
 metafile = true
 
 [[files]]
+file = "mods/ranged-weapon-api.pw.toml"
+hash = "89e50404074b0d75067f5b8fd5a8d5a0c4b6de2ef1079552f18dc08afb52d93f"
+metafile = true
+
+[[files]]
 file = "mods/rare-ice.pw.toml"
 hash = "54496c6587f1f5e49f8f89490fde5ba56006584cfa8d1bd80b0f61dfeaef865c"
 metafile = true
@@ -2783,13 +2795,28 @@ hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
 metafile = true
 
 [[files]]
+file = "mods/rogues-and-warriors.pw.toml"
+hash = "e35cf7c4bfef1d4cf8158c4df9134b93bce4f99e00829aa3d48912b7beffc0b7"
+metafile = true
+
+[[files]]
 file = "mods/rpl.pw.toml"
 hash = "7815e5a589de0c02a62ae83590e1f75f4d0c269e48f2435ce2ac448976ddf49f"
 metafile = true
 
 [[files]]
+file = "mods/runes.pw.toml"
+hash = "05c5359a4419b39c0e72c2693f0cda3bc5959520fe42b348d3bd701384491aef"
+metafile = true
+
+[[files]]
 file = "mods/sable.pw.toml"
 hash = "e4c43e944439f4941ba1c417ab3ac1ec3dbd9c95a8456a2069641d031317e142"
+metafile = true
+
+[[files]]
+file = "mods/shield-api.pw.toml"
+hash = "08f35f067c7a764a894254a8e5c790a8de5e03f21fcff2875a14a31f16b6627a"
 metafile = true
 
 [[files]]
@@ -2813,6 +2840,16 @@ hash = "bfe046bda32074d85647395e9eca88ff6d6d29c4b762866de437d302b81c9d53"
 metafile = true
 
 [[files]]
+file = "mods/skill-tree.pw.toml"
+hash = "24cb3b9895dc5026be8c92177cb0d90a843c00ea29782ce5ff63766360e3a57d"
+metafile = true
+
+[[files]]
+file = "mods/skills.pw.toml"
+hash = "1c42d0d46b5325d7c372926d2265f19c0d46a7222b0181596fa8b2ac74e7f126"
+metafile = true
+
+[[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "18ca1d438084a8578f4b75f12233db58ca1deec55f117fb875afa21f2c021559"
 metafile = true
@@ -2833,13 +2870,38 @@ hash = "8d8b6bd6054165cc3b84bac2d748b189d24d4aae409d5d381d57faa4bde22b76"
 metafile = true
 
 [[files]]
+file = "mods/spell-engine.pw.toml"
+hash = "31b26c60c0f1bf2fa9d8fac19689ac723f8f0bfe93779117212382f45db81605"
+metafile = true
+
+[[files]]
+file = "mods/spell-power.pw.toml"
+hash = "cc1491f8817a246d40d0222999788e8b3b442474e2c862637e1ef654997f3826"
+metafile = true
+
+[[files]]
+file = "mods/spellblade-next.pw.toml"
+hash = "264f2aa10377a2d5c8261ce410da2cb803daaf8a0088a048389dc803c0c0f0ef"
+metafile = true
+
+[[files]]
 file = "mods/squat-grow.pw.toml"
 hash = "6514d9db32d069dcc96b04075e2514d9dd1c63702424843b00336dc392c1630d"
 metafile = true
 
 [[files]]
+file = "mods/structure-pool-api.pw.toml"
+hash = "b43fd8343ee66b129ea22bcd7ba47ad392e7edc33cb24be0ed604b2225ed0229"
+metafile = true
+
+[[files]]
 file = "mods/supplementaries.pw.toml"
 hash = "9cfdabfae56ec49c0c3939640e3149a2deebd33dc342f3585e0c82b9ac326ab6"
+metafile = true
+
+[[files]]
+file = "mods/survival-fly.pw.toml"
+hash = "365f17e8de174dc8f0412f3fac31c9d9d6eb212116e1426d371f90980a11e45e"
 metafile = true
 
 [[files]]
@@ -2903,8 +2965,18 @@ hash = "8e8279c29671803cae3f9ab39c87956e4a4300fe8f9da9a9222850ca3253fb45"
 metafile = true
 
 [[files]]
+file = "mods/wizards.pw.toml"
+hash = "4fe6cc0f09a168ed71d96a30f67570ce76e0c3fa668adde71bd216cfd2b0541f"
+metafile = true
+
+[[files]]
 file = "mods/woodwalkers.pw.toml"
 hash = "3aedb6e42a2edc20e2c2ba06bbc94b0dd370322e87314c085331db01b160f061"
+metafile = true
+
+[[files]]
+file = "mods/wyrmroost.pw.toml"
+hash = "ae24777a079a508972fa1fb33597e00bcb0bb02069a81dc4f9999e99fb414dcd"
 metafile = true
 
 [[files]]

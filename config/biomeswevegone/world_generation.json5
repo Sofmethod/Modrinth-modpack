@@ -51,7 +51,7 @@
 		"biomeswevegone:dacite_shore": false,
 		"biomeswevegone:canadian_shield": false,
 		"biomeswevegone:sierra_badlands": false,
-		"biomeswevegone:araucaria_savanna": true,
+		"biomeswevegone:araucaria_savanna": false,
 		"biomeswevegone:ironwood_gour": false,
 		"biomeswevegone:aspen_boreal": false,
 		"biomeswevegone:cypress_wetlands": false,
