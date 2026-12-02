@@ -2061,6 +2061,11 @@ hash = "3045ea85c3cc2c9bd26017fc997912b98c2bf002c148010159162c5023f4ae71"
 metafile = true
 
 [[files]]
+file = "mods/book-of-dragons.pw.toml"
+hash = "f5b3ec2cd8918bead12de30efac8b306055f29740a620e668848acec540c5dea"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
 metafile = true
@@ -2373,6 +2378,11 @@ metafile = true
 [[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "9aab64fbec4cc794817026caf84e7d0dff14ba3892da94aa0e00d23c84560499"
+metafile = true
+
+[[files]]
+file = "mods/fauna-engine.pw.toml"
+hash = "f2a7ac6cdc81cdb026b2c762512afb64aea932e0df4ce076a81acf590ad2dc15"
 metafile = true
 
 [[files]]
