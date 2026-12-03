@@ -2640,6 +2640,11 @@ file = "mods/modchecker-1.0.0.jar"
 hash = "a2d8bb00bee9c6c935a5be631dc1f33ce8fc3f3938bdfb9b120dd390fe5274e6"
 
 [[files]]
+file = "mods/modern-companions.pw.toml"
+hash = "16f652a19b575bbb4719c1f393010cccaeccc2cf155d000ba9f8745872fd44b4"
+metafile = true
+
+[[files]]
 file = "mods/modern-industrialization.pw.toml"
 hash = "3792eaccd0f29d9bacc9e97cccd40b691c54439ae10c0fe362dfbf08c57000e1"
 metafile = true
